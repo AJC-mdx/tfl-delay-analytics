@@ -48498,3 +48498,15 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-11-30T07:45:46Z,piccadilly,Piccadilly,10,Good Service,,
 2026-11-30T07:45:46Z,victoria,Victoria,3,Part Suspended,Victoria Line: No service between Blackhorse Road and Walthamstow Central while we respond to a fire alert at Walthamstow Central. London Buses are accepting valid tickets via any reasonable route. GOOD SERVICE on the rest of the line.,RealTime
 2026-11-30T07:45:46Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-11-30T08:01:13Z,bakerloo,Bakerloo,10,Good Service,,
+2026-11-30T08:01:13Z,central,Central,9,Minor Delays,Central Line: Minor delays between North Acton and Ealing Broadway/West Ruislip and between Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line.,RealTime
+2026-11-30T08:01:13Z,circle,Circle,10,Good Service,,
+2026-11-30T08:01:13Z,district,District,10,Good Service,,
+2026-11-30T08:01:13Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-11-30T08:01:13Z,jubilee,Jubilee,10,Good Service,,
+2026-11-30T08:01:13Z,metropolitan,Metropolitan,10,Good Service,,
+2026-11-30T08:01:13Z,northern,Northern,9,Minor Delays,Northern Line: Minor delays due to a points failure at Kennington and train cancellations.,RealTime
+2026-11-30T08:01:13Z,piccadilly,Piccadilly,10,Good Service,,
+2026-11-30T08:01:13Z,victoria,Victoria,9,Minor Delays,Victoria Line: No service between Blackhorse Road and Walthamstow Central while we respond to a fire alert at Walthamstow Central and MINOR DELAYS on the rest of the line while we fix a faulty train at Warren Street. London Buses are accepting valid tickets via any reasonable route.,RealTime
+2026-11-30T08:01:13Z,victoria,Victoria,3,Part Suspended,Victoria Line: No service between Blackhorse Road and Walthamstow Central while we respond to a fire alert at Walthamstow Central and MINOR DELAYS on the rest of the line while we fix a faulty train at Warren Street. London Buses are accepting valid tickets via any reasonable route.,RealTime
+2026-11-30T08:01:13Z,waterloo-city,Waterloo & City,10,Good Service,,
