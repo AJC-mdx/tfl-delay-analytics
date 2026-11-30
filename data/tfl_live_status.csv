@@ -48810,3 +48810,14 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-11-30T14:30:51Z,piccadilly,Piccadilly,10,Good Service,,
 2026-11-30T14:30:51Z,victoria,Victoria,6,Severe Delays,"Victoria Line: Severe delays due to an earlier faulty train at Euston. London Buses, Weaver line, Suffragette line, Great Northern, Thameslink, Greater Anglia and South Western Railway are accepting valid tickets via any reasonable route.",RealTime
 2026-11-30T14:30:51Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-11-30T14:45:38Z,bakerloo,Bakerloo,10,Good Service,,
+2026-11-30T14:45:38Z,central,Central,9,Minor Delays,Central Line: Minor delays between North Acton and Ealing Broadway/West Ruislip and between Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line.,RealTime
+2026-11-30T14:45:38Z,circle,Circle,10,Good Service,,
+2026-11-30T14:45:38Z,district,District,10,Good Service,,
+2026-11-30T14:45:38Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-11-30T14:45:38Z,jubilee,Jubilee,10,Good Service,,
+2026-11-30T14:45:38Z,metropolitan,Metropolitan,10,Good Service,,
+2026-11-30T14:45:38Z,northern,Northern,10,Good Service,,
+2026-11-30T14:45:38Z,piccadilly,Piccadilly,10,Good Service,,
+2026-11-30T14:45:38Z,victoria,Victoria,6,Severe Delays,"Victoria Line: Severe delays due to an earlier faulty train at Euston. London Buses, Weaver line, Suffragette line, Great Northern, Thameslink, Greater Anglia and South Western Railway are accepting valid tickets via any reasonable route.",RealTime
+2026-11-30T14:45:38Z,waterloo-city,Waterloo & City,10,Good Service,,
