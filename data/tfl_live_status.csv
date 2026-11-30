@@ -48388,3 +48388,14 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-11-30T05:15:39Z,piccadilly,Piccadilly,10,Good Service,,
 2026-11-30T05:15:39Z,victoria,Victoria,10,Good Service,,
 2026-11-30T05:15:39Z,waterloo-city,Waterloo & City,20,Service Closed,Waterloo and City Line: Service will resume at 06:00.,RealTime
+2026-11-30T05:30:50Z,bakerloo,Bakerloo,10,Good Service,,
+2026-11-30T05:30:50Z,central,Central,10,Good Service,,
+2026-11-30T05:30:50Z,circle,Circle,6,Severe Delays,Circle Line: Severe delays following a late finish of engineering work. Tickets are being accepted on London Buses.,RealTime
+2026-11-30T05:30:50Z,district,District,10,Good Service,,
+2026-11-30T05:30:50Z,hammersmith-city,Hammersmith & City,6,Severe Delays,Hammersmith and City Line: Severe delays following a late finish of engineering work. Tickets are being accepted on London Buses.,RealTime
+2026-11-30T05:30:50Z,jubilee,Jubilee,10,Good Service,,
+2026-11-30T05:30:50Z,metropolitan,Metropolitan,10,Good Service,,
+2026-11-30T05:30:50Z,northern,Northern,10,Good Service,,
+2026-11-30T05:30:50Z,piccadilly,Piccadilly,10,Good Service,,
+2026-11-30T05:30:50Z,victoria,Victoria,10,Good Service,,
+2026-11-30T05:30:50Z,waterloo-city,Waterloo & City,20,Service Closed,Waterloo and City Line: Service will resume at 06:00.,RealTime
