@@ -48568,3 +48568,14 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-11-30T09:15:45Z,piccadilly,Piccadilly,10,Good Service,,
 2026-11-30T09:15:45Z,victoria,Victoria,9,Minor Delays,Victoria Line: Minor delays due to an earlier faulty train at Warren Street.,RealTime
 2026-11-30T09:15:45Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-11-30T09:30:54Z,bakerloo,Bakerloo,10,Good Service,,
+2026-11-30T09:30:54Z,central,Central,9,Minor Delays,Central Line: Minor delays between North Acton and Ealing Broadway/West Ruislip and between Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line.,RealTime
+2026-11-30T09:30:54Z,circle,Circle,10,Good Service,,
+2026-11-30T09:30:54Z,district,District,10,Good Service,,
+2026-11-30T09:30:54Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-11-30T09:30:54Z,jubilee,Jubilee,9,Minor Delays,Jubilee Line: Minor  due to an earlier person ill on a train at London Bridge.,RealTime
+2026-11-30T09:30:54Z,metropolitan,Metropolitan,10,Good Service,,
+2026-11-30T09:30:54Z,northern,Northern,9,Minor Delays,Northern Line: Minor delays due to a points failure at Kennington and train cancellations.,RealTime
+2026-11-30T09:30:54Z,piccadilly,Piccadilly,10,Good Service,,
+2026-11-30T09:30:54Z,victoria,Victoria,9,Minor Delays,Victoria Line: Minor delays due to an earlier faulty train at Warren Street.,RealTime
+2026-11-30T09:30:54Z,waterloo-city,Waterloo & City,10,Good Service,,
