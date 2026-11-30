@@ -48689,3 +48689,14 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-11-30T11:45:39Z,piccadilly,Piccadilly,6,Severe Delays,"Piccadilly Line: Severe delays between Rayners Lane and Uxbridge due to an earlier points failure at Rayners Lane, please use the Metropolitan line. London Buses are accepting valid tickets via any reasonable route. GOOD SERVICE on the rest of the line.",RealTime
 2026-11-30T11:45:39Z,victoria,Victoria,10,Good Service,,
 2026-11-30T11:45:39Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-11-30T12:01:14Z,bakerloo,Bakerloo,10,Good Service,,
+2026-11-30T12:01:14Z,central,Central,10,Good Service,,
+2026-11-30T12:01:14Z,circle,Circle,10,Good Service,,
+2026-11-30T12:01:14Z,district,District,10,Good Service,,
+2026-11-30T12:01:14Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-11-30T12:01:14Z,jubilee,Jubilee,10,Good Service,,
+2026-11-30T12:01:14Z,metropolitan,Metropolitan,9,Minor Delays,Metropolitan Line: Minor delays between Moor Park and Amersham due to train cancellations. The next southbound train from Amersham will be at 11:48. GOOD SERVICE on the rest of the line.,RealTime
+2026-11-30T12:01:14Z,northern,Northern,10,Good Service,,
+2026-11-30T12:01:14Z,piccadilly,Piccadilly,9,Minor Delays,Piccadilly Line: Minor delays between Rayners Lane and Uxbridge due to an earlier points failure at Rayners Lane. GOOD SERVICE on the rest of the line.,RealTime
+2026-11-30T12:01:14Z,victoria,Victoria,10,Good Service,,
+2026-11-30T12:01:14Z,waterloo-city,Waterloo & City,10,Good Service,,
