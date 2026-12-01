@@ -49497,3 +49497,14 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-01T05:15:37Z,piccadilly,Piccadilly,3,Part Suspended,Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.,RealTime
 2026-12-01T05:15:37Z,victoria,Victoria,10,Good Service,,
 2026-12-01T05:15:37Z,waterloo-city,Waterloo & City,20,Service Closed,Waterloo and City Line: Service will resume at 06:00.,RealTime
+2026-12-01T05:30:49Z,bakerloo,Bakerloo,10,Good Service,,
+2026-12-01T05:30:49Z,central,Central,10,Good Service,,
+2026-12-01T05:30:49Z,circle,Circle,10,Good Service,,
+2026-12-01T05:30:49Z,district,District,6,Severe Delays,District Line: Severe delays between Ealing Broadway and Earl's Court eastbound only due to train cancellations. Tickets are being accepted on London Buses and Elizabeth line services. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-01T05:30:49Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-01T05:30:49Z,jubilee,Jubilee,9,Minor Delays,Jubilee Line: Minor delays southbound only due to train cancellations. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-01T05:30:49Z,metropolitan,Metropolitan,10,Good Service,,
+2026-12-01T05:30:49Z,northern,Northern,10,Good Service,,
+2026-12-01T05:30:49Z,piccadilly,Piccadilly,3,Part Suspended,Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-01T05:30:49Z,victoria,Victoria,10,Good Service,,
+2026-12-01T05:30:49Z,waterloo-city,Waterloo & City,20,Service Closed,Waterloo and City Line: Service will resume at 06:00.,RealTime
