@@ -49662,3 +49662,14 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-01T09:01:00Z,piccadilly,Piccadilly,3,Part Suspended,Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.,RealTime
 2026-12-01T09:01:00Z,victoria,Victoria,10,Good Service,,
 2026-12-01T09:01:00Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-12-01T09:15:37Z,bakerloo,Bakerloo,10,Good Service,,
+2026-12-01T09:15:37Z,central,Central,9,Minor Delays,"Central Line: Minor delays between White City and Ealing Broadway/West Ruislip, and between Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line.",RealTime
+2026-12-01T09:15:37Z,circle,Circle,10,Good Service,,
+2026-12-01T09:15:37Z,district,District,6,Severe Delays,"District Line: Severe delays between Earl's Court and Ealing Broadway/Richmond  due to an earlier faulty train at Stamford Brook. London Buses, South Western Railway and Mildmay line are accepting valid tickets via any reasonable route. GOOD SERVICE on the rest of the line.",RealTime
+2026-12-01T09:15:37Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-01T09:15:37Z,jubilee,Jubilee,10,Good Service,,
+2026-12-01T09:15:37Z,metropolitan,Metropolitan,10,Good Service,,
+2026-12-01T09:15:37Z,northern,Northern,9,Minor Delays,Northern Line: Minor delays between Kennington and Camden Town via Charing Cross due to a points failure at Kennington. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-01T09:15:37Z,piccadilly,Piccadilly,3,Part Suspended,Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-01T09:15:37Z,victoria,Victoria,10,Good Service,,
+2026-12-01T09:15:37Z,waterloo-city,Waterloo & City,10,Good Service,,
