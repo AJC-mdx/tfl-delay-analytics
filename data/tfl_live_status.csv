@@ -49519,3 +49519,14 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-01T05:45:40Z,piccadilly,Piccadilly,3,Part Suspended,Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.,RealTime
 2026-12-01T05:45:40Z,victoria,Victoria,10,Good Service,,
 2026-12-01T05:45:40Z,waterloo-city,Waterloo & City,20,Service Closed,Waterloo and City Line: Service will resume at 06:00.,RealTime
+2026-12-01T06:01:05Z,bakerloo,Bakerloo,10,Good Service,,
+2026-12-01T06:01:05Z,central,Central,10,Good Service,,
+2026-12-01T06:01:05Z,circle,Circle,10,Good Service,,
+2026-12-01T06:01:05Z,district,District,10,Good Service,,
+2026-12-01T06:01:05Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-01T06:01:05Z,jubilee,Jubilee,9,Minor Delays,Jubilee Line: Minor delays southbound only due to train cancellations. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-01T06:01:05Z,metropolitan,Metropolitan,10,Good Service,,
+2026-12-01T06:01:05Z,northern,Northern,10,Good Service,,
+2026-12-01T06:01:05Z,piccadilly,Piccadilly,3,Part Suspended,Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-01T06:01:05Z,victoria,Victoria,10,Good Service,,
+2026-12-01T06:01:05Z,waterloo-city,Waterloo & City,20,Service Closed,Waterloo and City Line: Service will resume at 06:00.,RealTime
