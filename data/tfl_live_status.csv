@@ -50171,3 +50171,15 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-01T20:00:58Z,piccadilly,Piccadilly,3,Part Suspended,"Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services.",RealTime
 2026-12-01T20:00:58Z,victoria,Victoria,10,Good Service,,
 2026-12-01T20:00:58Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-12-01T20:15:41Z,bakerloo,Bakerloo,9,Minor Delays,Bakerloo Line: Minor delays due to train cancellations.,RealTime
+2026-12-01T20:15:41Z,central,Central,10,Good Service,,
+2026-12-01T20:15:41Z,circle,Circle,10,Good Service,,
+2026-12-01T20:15:41Z,district,District,10,Good Service,,
+2026-12-01T20:15:41Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-01T20:15:41Z,jubilee,Jubilee,9,Minor Delays,Jubilee Line: Minor delays due to train cancellations.,RealTime
+2026-12-01T20:15:41Z,metropolitan,Metropolitan,9,Minor Delays,Metropolitan Line: Minor delays between Rickmansworth and Amersham/Chesham while we fix a signal failure at Chorleywood. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-01T20:15:41Z,northern,Northern,9,Minor Delays,Northern Line: Minor delays due to a points failure at Kennington and an earlier obstruction on the track at Morden.,RealTime
+2026-12-01T20:15:41Z,piccadilly,Piccadilly,6,Severe Delays,"Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services.",RealTime
+2026-12-01T20:15:41Z,piccadilly,Piccadilly,3,Part Suspended,"Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS on the rest of the line due to an earlier faulty train at  Finsbury Park. Tickets will be accepted on London Buses, Elizabeth line, South Western Railway, Weaver line and Great Northern services.",RealTime
+2026-12-01T20:15:41Z,victoria,Victoria,10,Good Service,,
+2026-12-01T20:15:41Z,waterloo-city,Waterloo & City,10,Good Service,,
