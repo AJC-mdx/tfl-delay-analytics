@@ -49776,3 +49776,14 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-01T11:30:56Z,piccadilly,Piccadilly,3,Part Suspended,Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.,RealTime
 2026-12-01T11:30:56Z,victoria,Victoria,10,Good Service,,
 2026-12-01T11:30:56Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-12-01T11:42:17Z,bakerloo,Bakerloo,10,Good Service,,
+2026-12-01T11:42:17Z,central,Central,9,Minor Delays,"Central Line: Minor delays between White City and Ealing Broadway/West Ruislip, and between Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line.",RealTime
+2026-12-01T11:42:17Z,circle,Circle,10,Good Service,,
+2026-12-01T11:42:17Z,district,District,9,Minor Delays,District Line: Minor delays between Barking and Upminster and between Earl's Court and Ealing Broadway/ Richmond due to an earlier faulty train at Stamford Brook. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-01T11:42:17Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-01T11:42:17Z,jubilee,Jubilee,10,Good Service,,
+2026-12-01T11:42:17Z,metropolitan,Metropolitan,9,Minor Delays,Metropolitan Line: Minor delays between Harrow-on-the-Hill and Uxbridge due to an earlier customer incident at Rayners Lane. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-01T11:42:17Z,northern,Northern,9,Minor Delays,Northern Line: Minor delays between Camden Town and Kennington via Charing Cross due to a points failure at Kennington. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-01T11:42:17Z,piccadilly,Piccadilly,3,Part Suspended,Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-01T11:42:17Z,victoria,Victoria,10,Good Service,,
+2026-12-01T11:42:17Z,waterloo-city,Waterloo & City,10,Good Service,,
