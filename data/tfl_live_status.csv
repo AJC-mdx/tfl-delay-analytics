@@ -51101,3 +51101,14 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-02T16:00:57Z,piccadilly,Piccadilly,3,Part Suspended,Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.,RealTime
 2026-12-02T16:00:57Z,victoria,Victoria,10,Good Service,,
 2026-12-02T16:00:57Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-12-02T16:15:38Z,bakerloo,Bakerloo,10,Good Service,,
+2026-12-02T16:15:38Z,central,Central,6,Severe Delays,"Central Line: Severe delays due to train cancellations. Tickets are being accepted on London Buses, Elizabeth line, Chiltern Railways, Greater Anglia and Great Western Railway services via any reasonable route.",RealTime
+2026-12-02T16:15:38Z,circle,Circle,10,Good Service,,
+2026-12-02T16:15:38Z,district,District,10,Good Service,,
+2026-12-02T16:15:38Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-02T16:15:38Z,jubilee,Jubilee,10,Good Service,,
+2026-12-02T16:15:38Z,metropolitan,Metropolitan,10,Good Service,,
+2026-12-02T16:15:38Z,northern,Northern,9,Minor Delays,Northern Line: Minor delays between Camden Town and Kennington via Charing Cross due to a points failure at Kennington. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-02T16:15:38Z,piccadilly,Piccadilly,3,Part Suspended,Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-02T16:15:38Z,victoria,Victoria,10,Good Service,,
+2026-12-02T16:15:38Z,waterloo-city,Waterloo & City,10,Good Service,,
