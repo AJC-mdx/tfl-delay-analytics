@@ -51925,3 +51925,15 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-03T09:15:38Z,piccadilly,Piccadilly,3,Part Suspended,Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by significant leaf fall. Please use the Metropolitan line to complete your journey. MINOR DELAYS on the rest of the line due to an earlier points failure at Cockfosters. Tickets are being accepted on London Buses.,RealTime
 2026-12-03T09:15:38Z,victoria,Victoria,10,Good Service,,
 2026-12-03T09:15:38Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-12-03T09:30:58Z,bakerloo,Bakerloo,10,Good Service,,
+2026-12-03T09:30:58Z,central,Central,9,Minor Delays,Central Line: Minor delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-03T09:30:58Z,circle,Circle,10,Good Service,,
+2026-12-03T09:30:58Z,district,District,10,Good Service,,
+2026-12-03T09:30:58Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-03T09:30:58Z,jubilee,Jubilee,9,Minor Delays,Jubilee Line: Minor delays due to train cancellations.,RealTime
+2026-12-03T09:30:58Z,metropolitan,Metropolitan,10,Good Service,,
+2026-12-03T09:30:58Z,northern,Northern,9,Minor Delays,Northern Line: Minor delays between Camden Town and Kennington via Charing Cross duet to a points failure at Kennington. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-03T09:30:58Z,piccadilly,Piccadilly,9,Minor Delays,Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by significant leaf fall. Please use the Metropolitan line to complete your journey. MINOR DELAYS on the rest of the line due to an earlier points failure at Cockfosters. Tickets are being accepted on London Buses.,RealTime
+2026-12-03T09:30:58Z,piccadilly,Piccadilly,3,Part Suspended,Piccadilly Line: No service between Rayners Lane and Uxbridge all day to prevent damage to train wheels caused by significant leaf fall. Please use the Metropolitan line to complete your journey. MINOR DELAYS on the rest of the line due to an earlier points failure at Cockfosters. Tickets are being accepted on London Buses.,RealTime
+2026-12-03T09:30:58Z,victoria,Victoria,10,Good Service,,
+2026-12-03T09:30:58Z,waterloo-city,Waterloo & City,10,Good Service,,
