@@ -53307,3 +53307,16 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-04T15:30:59Z,piccadilly,Piccadilly,3,Part Suspended,Piccadilly Line: Severe delays between Acton Town and Heathrow Terminals due to an earlier trespasser on the track in the Hounslow Central area. Tickets are being accepted on London Buses and the Elizabeth Line. NO SERVICE between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey.  GOOD SERVICE on the rest of the line.,RealTime
 2026-12-04T15:30:59Z,victoria,Victoria,10,Good Service,,
 2026-12-04T15:30:59Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-12-04T15:45:35Z,bakerloo,Bakerloo,10,Good Service,,
+2026-12-04T15:45:35Z,central,Central,6,Severe Delays,Central Line: Severe delays between North Acton and Ealing Broadway and MINOR DELAYS between North Acton and West Ruislip and between Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-04T15:45:35Z,central,Central,9,Minor Delays,Central Line: Severe delays between North Acton and Ealing Broadway and MINOR DELAYS between North Acton and West Ruislip and between Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-04T15:45:35Z,circle,Circle,10,Good Service,,
+2026-12-04T15:45:35Z,district,District,9,Minor Delays,District Line: Minor delays between Barking and Upminster while we fix a faulty train at Plaistow. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-04T15:45:35Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-04T15:45:35Z,jubilee,Jubilee,9,Minor Delays,Jubilee Line: Minor delays due to train cancellations.,RealTime
+2026-12-04T15:45:35Z,metropolitan,Metropolitan,10,Good Service,,
+2026-12-04T15:45:35Z,northern,Northern,10,Good Service,,
+2026-12-04T15:45:35Z,piccadilly,Piccadilly,6,Severe Delays,Piccadilly Line: Severe delays between Acton Town and Heathrow Terminals due to an earlier trespasser on the track in the Hounslow Central area. Tickets are being accepted on London Buses and the Elizabeth Line. NO SERVICE between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey.  GOOD SERVICE on the rest of the line.,RealTime
+2026-12-04T15:45:35Z,piccadilly,Piccadilly,3,Part Suspended,Piccadilly Line: Severe delays between Acton Town and Heathrow Terminals due to an earlier trespasser on the track in the Hounslow Central area. Tickets are being accepted on London Buses and the Elizabeth Line. NO SERVICE between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey.  GOOD SERVICE on the rest of the line.,RealTime
+2026-12-04T15:45:35Z,victoria,Victoria,10,Good Service,,
+2026-12-04T15:45:35Z,waterloo-city,Waterloo & City,10,Good Service,,
