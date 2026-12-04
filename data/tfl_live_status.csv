@@ -53570,3 +53570,16 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-04T21:01:03Z,piccadilly,Piccadilly,10,Good Service,,
 2026-12-04T21:01:03Z,victoria,Victoria,10,Good Service,,
 2026-12-04T21:01:03Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-12-04T21:15:38Z,bakerloo,Bakerloo,10,Good Service,,
+2026-12-04T21:15:38Z,central,Central,6,Severe Delays,"Central Line: No service between Northolt and West Ruislip and SEVERE DELAYS between Northolt and North Acton while the emergency services deal with a casualty on the track. MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses, Elizabeth line, Great Western Railway and Chiltern Railways.",RealTime
+2026-12-04T21:15:38Z,central,Central,9,Minor Delays,"Central Line: No service between Northolt and West Ruislip and SEVERE DELAYS between Northolt and North Acton while the emergency services deal with a casualty on the track. MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses, Elizabeth line, Great Western Railway and Chiltern Railways.",RealTime
+2026-12-04T21:15:38Z,central,Central,3,Part Suspended,"Central Line: No service between Northolt and West Ruislip and SEVERE DELAYS between Northolt and North Acton while the emergency services deal with a casualty on the track. MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses, Elizabeth line, Great Western Railway and Chiltern Railways.",RealTime
+2026-12-04T21:15:38Z,circle,Circle,10,Good Service,,
+2026-12-04T21:15:38Z,district,District,10,Good Service,,
+2026-12-04T21:15:38Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-04T21:15:38Z,jubilee,Jubilee,10,Good Service,,
+2026-12-04T21:15:38Z,metropolitan,Metropolitan,10,Good Service,,
+2026-12-04T21:15:38Z,northern,Northern,10,Good Service,,
+2026-12-04T21:15:38Z,piccadilly,Piccadilly,10,Good Service,,
+2026-12-04T21:15:38Z,victoria,Victoria,10,Good Service,,
+2026-12-04T21:15:38Z,waterloo-city,Waterloo & City,10,Good Service,,
