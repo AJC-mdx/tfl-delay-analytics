@@ -52935,3 +52935,15 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-04T07:30:49Z,piccadilly,Piccadilly,10,Good Service,,
 2026-12-04T07:30:49Z,victoria,Victoria,10,Good Service,,
 2026-12-04T07:30:49Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-12-04T07:45:47Z,bakerloo,Bakerloo,10,Good Service,,
+2026-12-04T07:45:47Z,central,Central,9,Minor Delays,Central Line: Minor delays between North Acton and West Ruislip due to train cancellations. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-04T07:45:47Z,circle,Circle,10,Good Service,,
+2026-12-04T07:45:47Z,district,District,10,Good Service,,
+2026-12-04T07:45:47Z,hammersmith-city,Hammersmith & City,9,Minor Delays,Hammersmith and City Line: Minor delays due to train cancellations.,RealTime
+2026-12-04T07:45:47Z,jubilee,Jubilee,9,Minor Delays,Jubilee Line: Minor delays due to an earlier faulty train at Willesden Green.,RealTime
+2026-12-04T07:45:47Z,metropolitan,Metropolitan,9,Minor Delays,Metropolitan Line: Minor delays between Harrow-on-the-Hill and Watford due to train cancellations. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-04T07:45:47Z,northern,Northern,6,Severe Delays,"Northern Line: No service between Tooting Broadway and Morden, and SEVERE DELAYS on the rest of the line while we fix a points failure at Morden. Tickets are being accepted on London Buses, London Trams, Southeastern, Thameslink and South Western Railway.",RealTime
+2026-12-04T07:45:47Z,northern,Northern,3,Part Suspended,"Northern Line: No service between Tooting Broadway and Morden, and SEVERE DELAYS on the rest of the line while we fix a points failure at Morden. Tickets are being accepted on London Buses, London Trams, Southeastern, Thameslink and South Western Railway.",RealTime
+2026-12-04T07:45:47Z,piccadilly,Piccadilly,10,Good Service,,
+2026-12-04T07:45:47Z,victoria,Victoria,10,Good Service,,
+2026-12-04T07:45:47Z,waterloo-city,Waterloo & City,10,Good Service,,
