@@ -53080,3 +53080,14 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-04T10:30:51Z,piccadilly,Piccadilly,3,Part Suspended,Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.,RealTime
 2026-12-04T10:30:51Z,victoria,Victoria,10,Good Service,,
 2026-12-04T10:30:51Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-12-04T10:45:39Z,bakerloo,Bakerloo,9,Minor Delays,Bakerloo Line: Minor delays due to train cancellations.,RealTime
+2026-12-04T10:45:39Z,central,Central,9,Minor Delays,"Central Line: Minor delays between North Acton and West Ruislip/Ealing Broadway, and between Leytonstone and Epping / Hainault via Newbury Park  due to train cancellations. GOOD SERVICE on the rest of the line.",RealTime
+2026-12-04T10:45:39Z,circle,Circle,10,Good Service,,
+2026-12-04T10:45:39Z,district,District,10,Good Service,,
+2026-12-04T10:45:39Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-04T10:45:39Z,jubilee,Jubilee,10,Good Service,,
+2026-12-04T10:45:39Z,metropolitan,Metropolitan,10,Good Service,,
+2026-12-04T10:45:39Z,northern,Northern,9,Minor Delays,Northern Line: Minor delays due to an earlier points failure at Morden.,RealTime
+2026-12-04T10:45:39Z,piccadilly,Piccadilly,3,Part Suspended,Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-04T10:45:39Z,victoria,Victoria,10,Good Service,,
+2026-12-04T10:45:39Z,waterloo-city,Waterloo & City,10,Good Service,,
