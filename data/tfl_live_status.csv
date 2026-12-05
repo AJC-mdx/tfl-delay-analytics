@@ -54693,3 +54693,17 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-05T19:45:38Z,victoria,Victoria,10,Good Service,,
 2026-12-05T19:45:38Z,waterloo-city,Waterloo & City,4,Planned Closure,"Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays.",Information
 2026-12-05T19:45:38Z,waterloo-city,Waterloo & City,20,Service Closed,Waterloo and City Line: Service will resume at 06:00 on Monday.,RealTime
+2026-12-05T20:00:55Z,bakerloo,Bakerloo,10,Good Service,,
+2026-12-05T20:00:55Z,central,Central,9,Minor Delays,Central Line: Minor delays due to train cancellations.,RealTime
+2026-12-05T20:00:55Z,circle,Circle,10,Good Service,,
+2026-12-05T20:00:55Z,district,District,9,Minor Delays,District Line: No service between Earl's Court and Kensington (Olympia) and SEVERE DELAYS between Earl's Court and Ealing Broadway due to train cancellations. MINOR DELAYS on the rest of the line.,RealTime
+2026-12-05T20:00:55Z,district,District,6,Severe Delays,District Line: No service between Earl's Court and Kensington (Olympia) and SEVERE DELAYS between Earl's Court and Ealing Broadway due to train cancellations. MINOR DELAYS on the rest of the line.,RealTime
+2026-12-05T20:00:55Z,district,District,3,Part Suspended,District Line: No service between Earl's Court and Kensington (Olympia) and SEVERE DELAYS between Earl's Court and Ealing Broadway due to train cancellations. MINOR DELAYS on the rest of the line.,RealTime
+2026-12-05T20:00:55Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-05T20:00:55Z,jubilee,Jubilee,10,Good Service,,
+2026-12-05T20:00:55Z,metropolitan,Metropolitan,10,Good Service,,
+2026-12-05T20:00:55Z,northern,Northern,10,Good Service,,
+2026-12-05T20:00:55Z,piccadilly,Piccadilly,10,Good Service,,
+2026-12-05T20:00:55Z,victoria,Victoria,10,Good Service,,
+2026-12-05T20:00:55Z,waterloo-city,Waterloo & City,4,Planned Closure,"Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays.",Information
+2026-12-05T20:00:55Z,waterloo-city,Waterloo & City,20,Service Closed,Waterloo and City Line: Service will resume at 06:00 on Monday.,RealTime
