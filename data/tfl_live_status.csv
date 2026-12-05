@@ -53712,3 +53712,14 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-04T23:45:37Z,piccadilly,Piccadilly,3,Part Suspended,Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.,RealTime
 2026-12-04T23:45:37Z,victoria,Victoria,10,Good Service,,
 2026-12-04T23:45:37Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-12-05T00:01:05Z,bakerloo,Bakerloo,10,Good Service,,
+2026-12-05T00:01:05Z,central,Central,10,Good Service,,
+2026-12-05T00:01:05Z,circle,Circle,10,Good Service,,
+2026-12-05T00:01:05Z,district,District,6,Severe Delays,District Line: Severe delays between Ealing Broadway and Turnham Green eastbound only due to train cancellations. Tickets are being accepted on London Buses. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-05T00:01:05Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-05T00:01:05Z,jubilee,Jubilee,10,Good Service,,
+2026-12-05T00:01:05Z,metropolitan,Metropolitan,10,Good Service,,
+2026-12-05T00:01:05Z,northern,Northern,10,Good Service,,
+2026-12-05T00:01:05Z,piccadilly,Piccadilly,3,Part Suspended,Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-05T00:01:05Z,victoria,Victoria,10,Good Service,,
+2026-12-05T00:01:05Z,waterloo-city,Waterloo & City,10,Good Service,,
