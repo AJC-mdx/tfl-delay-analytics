@@ -54446,3 +54446,15 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-05T14:45:38Z,victoria,Victoria,10,Good Service,,
 2026-12-05T14:45:38Z,waterloo-city,Waterloo & City,4,Planned Closure,"Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays.",Information
 2026-12-05T14:45:38Z,waterloo-city,Waterloo & City,20,Service Closed,Waterloo and City Line: Service will resume at 06:00 on Monday.,RealTime
+2026-12-05T15:01:00Z,bakerloo,Bakerloo,10,Good Service,,
+2026-12-05T15:01:00Z,central,Central,10,Good Service,,
+2026-12-05T15:01:00Z,circle,Circle,9,Minor Delays,Circle Line: Minor delays anti-clockwise due to train cancellations. GOOD SERVICE clockwise.,RealTime
+2026-12-05T15:01:00Z,district,District,9,Minor Delays,District Line: Minor delays between Barking and Upminster due to an earlier faulty train at Plaistow. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-05T15:01:00Z,hammersmith-city,Hammersmith & City,9,Minor Delays,Hammersmith and City Line: Minor delays due to train cancellations.,RealTime
+2026-12-05T15:01:00Z,jubilee,Jubilee,10,Good Service,,
+2026-12-05T15:01:00Z,metropolitan,Metropolitan,9,Minor Delays,Metropolitan Line: Minor delays between Rickmansworth and Chesham due to train cancellations. The next southbound train will be at 14:56. MINOR DELAYS between Harrow-on-the-hill and Uxbridge due to train cancellations.  GOOD SERVICE on the rest of the line.,RealTime
+2026-12-05T15:01:00Z,northern,Northern,10,Good Service,,
+2026-12-05T15:01:00Z,piccadilly,Piccadilly,10,Good Service,,
+2026-12-05T15:01:00Z,victoria,Victoria,10,Good Service,,
+2026-12-05T15:01:00Z,waterloo-city,Waterloo & City,4,Planned Closure,"Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays.",Information
+2026-12-05T15:01:00Z,waterloo-city,Waterloo & City,20,Service Closed,Waterloo and City Line: Service will resume at 06:00 on Monday.,RealTime
