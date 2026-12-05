@@ -54338,3 +54338,15 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-05T12:45:34Z,victoria,Victoria,10,Good Service,,
 2026-12-05T12:45:34Z,waterloo-city,Waterloo & City,4,Planned Closure,"Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays.",Information
 2026-12-05T12:45:34Z,waterloo-city,Waterloo & City,20,Service Closed,Waterloo and City Line: Service will resume at 06:00 on Monday.,RealTime
+2026-12-05T13:01:01Z,bakerloo,Bakerloo,10,Good Service,,
+2026-12-05T13:01:01Z,central,Central,10,Good Service,,
+2026-12-05T13:01:01Z,circle,Circle,10,Good Service,,
+2026-12-05T13:01:01Z,district,District,6,Severe Delays,"District Line: Severe delays between Barking and Upminster due to an earlier trespasser on the track in the Barking area. Tickets are being accepted on London Buses, DLR and C2C services. GOOD SERVICE on the rest of the line.",RealTime
+2026-12-05T13:01:01Z,hammersmith-city,Hammersmith & City,6,Severe Delays,Hammersmith and City Line: Severe delays due to earlier trespasser on the track in the Barking area. Tickets will be accepted on London Buses.,RealTime
+2026-12-05T13:01:01Z,jubilee,Jubilee,10,Good Service,,
+2026-12-05T13:01:01Z,metropolitan,Metropolitan,10,Good Service,,
+2026-12-05T13:01:01Z,northern,Northern,9,Minor Delays,Northern Line: Minor delays due to an earlier faulty train at Clapham South.,RealTime
+2026-12-05T13:01:01Z,piccadilly,Piccadilly,10,Good Service,,
+2026-12-05T13:01:01Z,victoria,Victoria,10,Good Service,,
+2026-12-05T13:01:01Z,waterloo-city,Waterloo & City,4,Planned Closure,"Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays.",Information
+2026-12-05T13:01:01Z,waterloo-city,Waterloo & City,20,Service Closed,Waterloo and City Line: Service will resume at 06:00 on Monday.,RealTime
