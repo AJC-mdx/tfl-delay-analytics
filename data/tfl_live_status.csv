@@ -54884,3 +54884,14 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-05T23:30:57Z,piccadilly,Piccadilly,10,Good Service,,
 2026-12-05T23:30:57Z,victoria,Victoria,10,Good Service,,
 2026-12-05T23:30:57Z,waterloo-city,Waterloo & City,4,Planned Closure,"Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays.",Information
+2026-12-05T23:45:34Z,bakerloo,Bakerloo,10,Good Service,,
+2026-12-05T23:45:34Z,central,Central,9,Minor Delays,Central Line: Minor delays due to train cancellations.,RealTime
+2026-12-05T23:45:34Z,circle,Circle,10,Good Service,,
+2026-12-05T23:45:34Z,district,District,9,Minor Delays,District Line: Minor delays due to train cancellations.,RealTime
+2026-12-05T23:45:34Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-05T23:45:34Z,jubilee,Jubilee,10,Good Service,,
+2026-12-05T23:45:34Z,metropolitan,Metropolitan,9,Minor Delays,"Metropolitan Line: Minor delays between Moor Park and Amersham/Chesham due to train cancellations. After the 23:48 departure from Amersham, the next southbound train will be at 00:29. GOOD SERVICE on the rest of the line.",RealTime
+2026-12-05T23:45:34Z,northern,Northern,9,Minor Delays,Northern Line: Minor delays due to an earlier fire alert at Kennington.,RealTime
+2026-12-05T23:45:34Z,piccadilly,Piccadilly,10,Good Service,,
+2026-12-05T23:45:34Z,victoria,Victoria,10,Good Service,,
+2026-12-05T23:45:34Z,waterloo-city,Waterloo & City,4,Planned Closure,"Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays.",Information
