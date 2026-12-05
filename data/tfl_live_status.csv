@@ -54290,3 +54290,15 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-05T11:45:40Z,victoria,Victoria,10,Good Service,,
 2026-12-05T11:45:40Z,waterloo-city,Waterloo & City,4,Planned Closure,"Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays.",Information
 2026-12-05T11:45:40Z,waterloo-city,Waterloo & City,20,Service Closed,Waterloo and City Line: Service will resume at 06:00 on Monday.,RealTime
+2026-12-05T12:01:00Z,bakerloo,Bakerloo,10,Good Service,,
+2026-12-05T12:01:00Z,central,Central,10,Good Service,,
+2026-12-05T12:01:00Z,circle,Circle,10,Good Service,,
+2026-12-05T12:01:00Z,district,District,9,Minor Delays,District Line: Minor delays between Tower Hill and Barking due to an earlier faulty train at Earl's Court. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-05T12:01:00Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-05T12:01:00Z,jubilee,Jubilee,10,Good Service,,
+2026-12-05T12:01:00Z,metropolitan,Metropolitan,10,Good Service,,
+2026-12-05T12:01:00Z,northern,Northern,9,Minor Delays,Northern Line: Minor delays due to an earlier faulty train at Clapham South.,RealTime
+2026-12-05T12:01:00Z,piccadilly,Piccadilly,10,Good Service,,
+2026-12-05T12:01:00Z,victoria,Victoria,10,Good Service,,
+2026-12-05T12:01:00Z,waterloo-city,Waterloo & City,4,Planned Closure,"Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays.",Information
+2026-12-05T12:01:00Z,waterloo-city,Waterloo & City,20,Service Closed,Waterloo and City Line: Service will resume at 06:00 on Monday.,RealTime
