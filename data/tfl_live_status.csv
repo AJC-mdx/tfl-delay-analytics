@@ -54240,3 +54240,16 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-05T10:45:35Z,victoria,Victoria,10,Good Service,,
 2026-12-05T10:45:35Z,waterloo-city,Waterloo & City,4,Planned Closure,"Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays.",Information
 2026-12-05T10:45:35Z,waterloo-city,Waterloo & City,20,Service Closed,Waterloo and City Line: Service will resume at 06:00 on Monday.,RealTime
+2026-12-05T11:01:03Z,bakerloo,Bakerloo,10,Good Service,,
+2026-12-05T11:01:03Z,central,Central,10,Good Service,,
+2026-12-05T11:01:03Z,circle,Circle,10,Good Service,,
+2026-12-05T11:01:03Z,district,District,6,Severe Delays,District Line: Severe delays between Edgware Road and High Street Kensington and MINOR DELAYS between Earl's Court and Tower Hill eastbound only due to an earlier faulty train at Earl's Court. Tickets will be accepted on London Buses. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-05T11:01:03Z,district,District,9,Minor Delays,District Line: Severe delays between Edgware Road and High Street Kensington and MINOR DELAYS between Earl's Court and Tower Hill eastbound only due to an earlier faulty train at Earl's Court. Tickets will be accepted on London Buses. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-05T11:01:03Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-05T11:01:03Z,jubilee,Jubilee,10,Good Service,,
+2026-12-05T11:01:03Z,metropolitan,Metropolitan,10,Good Service,,
+2026-12-05T11:01:03Z,northern,Northern,6,Severe Delays,"Northern Line: Severe delays due to an earlier faulty train at Clapham South. Tickets will be accepted on London Buses, London Trams, Thameslink and South Western Railway services via any reasonable route.",RealTime
+2026-12-05T11:01:03Z,piccadilly,Piccadilly,10,Good Service,,
+2026-12-05T11:01:03Z,victoria,Victoria,10,Good Service,,
+2026-12-05T11:01:03Z,waterloo-city,Waterloo & City,4,Planned Closure,"Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays.",Information
+2026-12-05T11:01:03Z,waterloo-city,Waterloo & City,20,Service Closed,Waterloo and City Line: Service will resume at 06:00 on Monday.,RealTime
