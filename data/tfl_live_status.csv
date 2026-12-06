@@ -55968,3 +55968,15 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-06T22:45:36Z,piccadilly,Piccadilly,10,Good Service,,
 2026-12-06T22:45:36Z,victoria,Victoria,10,Good Service,,
 2026-12-06T22:45:36Z,waterloo-city,Waterloo & City,4,Planned Closure,"Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays.",Information
+2026-12-06T23:00:58Z,bakerloo,Bakerloo,5,Part Closure,"BAKERLOO LINE: Sunday 6 December, no service between Queens Park and Harrow & Wealdstone. There will also be no LIONESS LINE service between Willesden Junction and Harrow & Wealdstone. Special bus service 718 operates. LONDON NORTH WESTERN RAILWAY trains continue to stop at Harrow & Wealdstone. SOUTHERN trains stop at Wembley Central and Harrow & Wealdstone between 1300 and 2000 only",PlannedWork
+2026-12-06T23:00:58Z,central,Central,6,Severe Delays,"Central Line: For the rest of the day, no service between White City and Woodford / Hainault via Newbury Park while emergency services deal with a casualty on the track. SEVERE DELAYS between White City and Ealing Broadway / West Ruislip and between Woodford and Epping / Hainault via Grange Hill. Tickets are being accepted on London Buses. Please use other routes where possible.",RealTime
+2026-12-06T23:00:58Z,central,Central,3,Part Suspended,"Central Line: For the rest of the day, no service between White City and Woodford / Hainault via Newbury Park while emergency services deal with a casualty on the track. SEVERE DELAYS between White City and Ealing Broadway / West Ruislip and between Woodford and Epping / Hainault via Grange Hill. Tickets are being accepted on London Buses. Please use other routes where possible.",RealTime
+2026-12-06T23:00:58Z,circle,Circle,10,Good Service,,
+2026-12-06T23:00:58Z,district,District,5,Part Closure,"DISTRICT LINE: Sunday 6 December, no service between Turnham Green and Richmond. There will also be no MILDMAY LINE service between Willesden Junction and Richmond. Replacement bus service R operates between Willesden Junction and Richmond via Acton Central (The Vale), South Acton (Acton Lane), Turnham Green Station, Chiswick Park (Chiswick High Road), Gunnersbury and Kew Gardens (Royal Botanic Gardens).",PlannedWork
+2026-12-06T23:00:58Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-06T23:00:58Z,jubilee,Jubilee,10,Good Service,,
+2026-12-06T23:00:58Z,metropolitan,Metropolitan,10,Good Service,,
+2026-12-06T23:00:58Z,northern,Northern,10,Good Service,,
+2026-12-06T23:00:58Z,piccadilly,Piccadilly,10,Good Service,,
+2026-12-06T23:00:58Z,victoria,Victoria,10,Good Service,,
+2026-12-06T23:00:58Z,waterloo-city,Waterloo & City,4,Planned Closure,"Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays.",Information
