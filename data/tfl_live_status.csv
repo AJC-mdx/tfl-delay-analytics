@@ -56301,3 +56301,14 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-07T05:45:38Z,piccadilly,Piccadilly,10,Good Service,,
 2026-12-07T05:45:38Z,victoria,Victoria,6,Severe Delays,"Victoria Line: Severe delays between Walthamstow Central and Seven Sisters due to train cancellations. Tickets are being accepted on London Buses, Weaver line, Suffragette line, Great Northern and Greater Anglia services. GOOD SERVICE on the rest of the line.",RealTime
 2026-12-07T05:45:38Z,waterloo-city,Waterloo & City,20,Service Closed,Waterloo and City Line: Service will resume at 06:00.,RealTime
+2026-12-07T06:01:04Z,bakerloo,Bakerloo,10,Good Service,,
+2026-12-07T06:01:04Z,central,Central,10,Good Service,,
+2026-12-07T06:01:04Z,circle,Circle,9,Minor Delays,Circle Line: Minor delays anticlockwise while we fix a faulty train at Edgware Road. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-07T06:01:04Z,district,District,10,Good Service,,
+2026-12-07T06:01:04Z,hammersmith-city,Hammersmith & City,9,Minor Delays,Hammersmith and City Line: Minor delays due to train cancellations.,RealTime
+2026-12-07T06:01:04Z,jubilee,Jubilee,10,Good Service,,
+2026-12-07T06:01:04Z,metropolitan,Metropolitan,10,Good Service,,
+2026-12-07T06:01:04Z,northern,Northern,10,Good Service,,
+2026-12-07T06:01:04Z,piccadilly,Piccadilly,10,Good Service,,
+2026-12-07T06:01:04Z,victoria,Victoria,6,Severe Delays,"Victoria Line: Severe delays between Walthamstow Central and Seven Sisters due to train cancellations. Tickets are being accepted on London Buses, Weaver line, Suffragette line, Great Northern and Greater Anglia services. GOOD SERVICE on the rest of the line.",RealTime
+2026-12-07T06:01:04Z,waterloo-city,Waterloo & City,10,Good Service,,
