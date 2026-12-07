@@ -56543,3 +56543,15 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-07T11:01:01Z,piccadilly,Piccadilly,10,Good Service,,
 2026-12-07T11:01:01Z,victoria,Victoria,9,Minor Delays,Victoria Line: Minor delays due to train cancellations.,RealTime
 2026-12-07T11:01:01Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-12-07T11:15:37Z,bakerloo,Bakerloo,6,Severe Delays,"Bakerloo Line: No service between Queen's Park and Paddington while we fix a faulty train at Queen's Park. SEVERE DELAYS on the rest of the line.  Tickets are being accepted on London Buses, Lioness line and London Northwestern Railway services via any reasonable route.",RealTime
+2026-12-07T11:15:37Z,bakerloo,Bakerloo,3,Part Suspended,"Bakerloo Line: No service between Queen's Park and Paddington while we fix a faulty train at Queen's Park. SEVERE DELAYS on the rest of the line.  Tickets are being accepted on London Buses, Lioness line and London Northwestern Railway services via any reasonable route.",RealTime
+2026-12-07T11:15:37Z,central,Central,9,Minor Delays,Central Line: Minor delays due to train cancellations.,RealTime
+2026-12-07T11:15:37Z,circle,Circle,10,Good Service,,
+2026-12-07T11:15:37Z,district,District,10,Good Service,,
+2026-12-07T11:15:37Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-07T11:15:37Z,jubilee,Jubilee,10,Good Service,,
+2026-12-07T11:15:37Z,metropolitan,Metropolitan,10,Good Service,,
+2026-12-07T11:15:37Z,northern,Northern,10,Good Service,,
+2026-12-07T11:15:37Z,piccadilly,Piccadilly,10,Good Service,,
+2026-12-07T11:15:37Z,victoria,Victoria,9,Minor Delays,Victoria Line: Minor delays due to train cancellations.,RealTime
+2026-12-07T11:15:37Z,waterloo-city,Waterloo & City,10,Good Service,,
