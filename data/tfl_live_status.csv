@@ -56444,3 +56444,14 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-07T09:01:03Z,piccadilly,Piccadilly,3,Part Suspended,Piccadilly Line: No service between Rayners Lane and Uxbridge due to train cancellations. Tickets are being accepted on London Buses. GOOD SERVICE on the rest of the line.,RealTime
 2026-12-07T09:01:03Z,victoria,Victoria,6,Severe Delays,Victoria Line: Severe delays due to train cancellations.,RealTime
 2026-12-07T09:01:03Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-12-07T09:15:42Z,bakerloo,Bakerloo,10,Good Service,,
+2026-12-07T09:15:42Z,central,Central,9,Minor Delays,Central Line: Minor delays due to train cancellations.,RealTime
+2026-12-07T09:15:42Z,circle,Circle,10,Good Service,,
+2026-12-07T09:15:42Z,district,District,9,Minor Delays,District Line: Minor delays between Tower Hill and Earl's Court westbound only due to train cancellations. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-07T09:15:42Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-07T09:15:42Z,jubilee,Jubilee,9,Minor Delays,Jubilee Line: Minor delays due to train cancellations.,RealTime
+2026-12-07T09:15:42Z,metropolitan,Metropolitan,10,Good Service,,
+2026-12-07T09:15:42Z,northern,Northern,10,Good Service,,
+2026-12-07T09:15:42Z,piccadilly,Piccadilly,3,Part Suspended,Piccadilly Line: No service between Rayners Lane and Uxbridge due to train cancellations. Tickets are being accepted on London Buses. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-07T09:15:42Z,victoria,Victoria,9,Minor Delays,Victoria Line: Minor delays due to train cancellations.,RealTime
+2026-12-07T09:15:42Z,waterloo-city,Waterloo & City,10,Good Service,,
