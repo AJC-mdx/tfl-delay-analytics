@@ -56610,3 +56610,15 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-07T12:30:51Z,piccadilly,Piccadilly,10,Good Service,,
 2026-12-07T12:30:51Z,victoria,Victoria,9,Minor Delays,Victoria Line: Minor delays due to train cancellations.,RealTime
 2026-12-07T12:30:51Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-12-07T12:45:45Z,bakerloo,Bakerloo,9,Minor Delays,"Bakerloo Line: Severe delays between Queen's Park and Harrow & Wealdstone and MINOR DELAYS on the rest of the line due to an earlier faulty train at Queen's Park. Tickets are being accepted on London Buses, Lioness line and London Northwestern Railway services via any reasonable route.",RealTime
+2026-12-07T12:45:45Z,bakerloo,Bakerloo,6,Severe Delays,"Bakerloo Line: Severe delays between Queen's Park and Harrow & Wealdstone and MINOR DELAYS on the rest of the line due to an earlier faulty train at Queen's Park. Tickets are being accepted on London Buses, Lioness line and London Northwestern Railway services via any reasonable route.",RealTime
+2026-12-07T12:45:45Z,central,Central,9,Minor Delays,Central Line: Minor delays due to train cancellations.,RealTime
+2026-12-07T12:45:45Z,circle,Circle,10,Good Service,,
+2026-12-07T12:45:45Z,district,District,9,Minor Delays,"District Line: Minor delays between West Ham and Upminster eastbound only while we fix a faulty train at Mile End, and MINOR DELAYS between Earl's Court and Wimbledon due to an earlier points failure at Parsons Green. GOOD SERVICE on the rest of the line.",RealTime
+2026-12-07T12:45:45Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-07T12:45:45Z,jubilee,Jubilee,10,Good Service,,
+2026-12-07T12:45:45Z,metropolitan,Metropolitan,10,Good Service,,
+2026-12-07T12:45:45Z,northern,Northern,10,Good Service,,
+2026-12-07T12:45:45Z,piccadilly,Piccadilly,10,Good Service,,
+2026-12-07T12:45:45Z,victoria,Victoria,9,Minor Delays,Victoria Line: Minor delays due to train cancellations.,RealTime
+2026-12-07T12:45:45Z,waterloo-city,Waterloo & City,10,Good Service,,
