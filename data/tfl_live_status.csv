@@ -56758,3 +56758,14 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-07T15:45:39Z,piccadilly,Piccadilly,10,Good Service,,
 2026-12-07T15:45:39Z,victoria,Victoria,10,Good Service,,
 2026-12-07T15:45:39Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-12-07T16:00:57Z,bakerloo,Bakerloo,10,Good Service,,
+2026-12-07T16:00:57Z,central,Central,9,Minor Delays,Central Line: Minor delays due to train cancellations.,RealTime
+2026-12-07T16:00:57Z,circle,Circle,10,Good Service,,
+2026-12-07T16:00:57Z,district,District,9,Minor Delays,District Line: Minor delays between Turnham Green and Richmond due to an earlier faulty train at Mile End. GOOD SERVICE on the rest of the line,RealTime
+2026-12-07T16:00:57Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-07T16:00:57Z,jubilee,Jubilee,10,Good Service,,
+2026-12-07T16:00:57Z,metropolitan,Metropolitan,10,Good Service,,
+2026-12-07T16:00:57Z,northern,Northern,10,Good Service,,
+2026-12-07T16:00:57Z,piccadilly,Piccadilly,10,Good Service,,
+2026-12-07T16:00:57Z,victoria,Victoria,10,Good Service,,
+2026-12-07T16:00:57Z,waterloo-city,Waterloo & City,10,Good Service,,
