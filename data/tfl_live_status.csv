@@ -57069,3 +57069,15 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-07T23:01:01Z,piccadilly,Piccadilly,10,Good Service,,
 2026-12-07T23:01:01Z,victoria,Victoria,10,Good Service,,
 2026-12-07T23:01:01Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-12-07T23:15:34Z,bakerloo,Bakerloo,10,Good Service,,
+2026-12-07T23:15:34Z,central,Central,6,Severe Delays,Central Line: Severe delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. Tickets are being accepted on London Buses. MINOR DELAYS on the rest of the line.,RealTime
+2026-12-07T23:15:34Z,central,Central,9,Minor Delays,Central Line: Severe delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. Tickets are being accepted on London Buses. MINOR DELAYS on the rest of the line.,RealTime
+2026-12-07T23:15:34Z,circle,Circle,10,Good Service,,
+2026-12-07T23:15:34Z,district,District,10,Good Service,,
+2026-12-07T23:15:34Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-07T23:15:34Z,jubilee,Jubilee,10,Good Service,,
+2026-12-07T23:15:34Z,metropolitan,Metropolitan,10,Good Service,,
+2026-12-07T23:15:34Z,northern,Northern,10,Good Service,,
+2026-12-07T23:15:34Z,piccadilly,Piccadilly,10,Good Service,,
+2026-12-07T23:15:34Z,victoria,Victoria,10,Good Service,,
+2026-12-07T23:15:34Z,waterloo-city,Waterloo & City,10,Good Service,,
