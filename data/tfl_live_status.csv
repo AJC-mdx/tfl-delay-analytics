@@ -57602,3 +57602,15 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-08T10:01:01Z,piccadilly,Piccadilly,10,Good Service,,
 2026-12-08T10:01:01Z,victoria,Victoria,10,Good Service,,
 2026-12-08T10:01:01Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-12-08T10:15:37Z,bakerloo,Bakerloo,6,Severe Delays,Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line while we fix a faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route.,RealTime
+2026-12-08T10:15:37Z,bakerloo,Bakerloo,3,Part Suspended,Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and SEVERE DELAYS on the rest of the line while we fix a faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route.,RealTime
+2026-12-08T10:15:37Z,central,Central,10,Good Service,,
+2026-12-08T10:15:37Z,circle,Circle,10,Good Service,,
+2026-12-08T10:15:37Z,district,District,10,Good Service,,
+2026-12-08T10:15:37Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-08T10:15:37Z,jubilee,Jubilee,6,Severe Delays,"Jubilee Line: Severe delays due to an earlier points failure at Neasden. Tickets are being accepted on London Buses and Thameslink, Mildmay line, Elizabeth line, C2C and DLR.",RealTime
+2026-12-08T10:15:37Z,metropolitan,Metropolitan,9,Minor Delays,Metropolitan Line: Minor delays between Harrow-on-the-Hill and Uxbridge/Watford due to an earlier points failure at Neasden. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-08T10:15:37Z,northern,Northern,10,Good Service,,
+2026-12-08T10:15:37Z,piccadilly,Piccadilly,10,Good Service,,
+2026-12-08T10:15:37Z,victoria,Victoria,10,Good Service,,
+2026-12-08T10:15:37Z,waterloo-city,Waterloo & City,10,Good Service,,
