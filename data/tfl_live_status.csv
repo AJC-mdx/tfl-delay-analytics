@@ -58196,3 +58196,16 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-08T23:01:06Z,piccadilly,Piccadilly,10,Good Service,,
 2026-12-08T23:01:06Z,victoria,Victoria,10,Good Service,,
 2026-12-08T23:01:06Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-12-08T23:15:40Z,bakerloo,Bakerloo,3,Part Suspended,Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone while we fix a points failure at Stonebridge Park. London Buses are accepting valid tickets via any reasonable route. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-08T23:15:40Z,central,Central,6,Severe Delays,"Central Line: Severe delays due to train cancellations. Tickets will be accepted on London Buses, Liberty line, Elizabeth line, Chiltern Railways, Great Western Railway and Greater Anglia services via any reasonable route.",RealTime
+2026-12-08T23:15:40Z,circle,Circle,2,Suspended,Circle Line: No service while emergency services deal with a casualty on the track. London Buses are accepting valid tickets via any reasonable route.,RealTime
+2026-12-08T23:15:40Z,district,District,10,Good Service,,
+2026-12-08T23:15:40Z,hammersmith-city,Hammersmith & City,6,Severe Delays,Hammersmith and City Line: No service between King's Cross St. Pancras and Barking while emergency services deal with a casualty on the track. SEVERE DELAYS on the rest of the line.,RealTime
+2026-12-08T23:15:40Z,hammersmith-city,Hammersmith & City,3,Part Suspended,Hammersmith and City Line: No service between King's Cross St. Pancras and Barking while emergency services deal with a casualty on the track. SEVERE DELAYS on the rest of the line.,RealTime
+2026-12-08T23:15:40Z,jubilee,Jubilee,10,Good Service,,
+2026-12-08T23:15:40Z,metropolitan,Metropolitan,6,Severe Delays,Metropolitan Line: No service between King's Cross St. Pancras and Aldgate while emergency services deal with a casualty on the track. SEVERE DELAYS on the rest of the line.,RealTime
+2026-12-08T23:15:40Z,metropolitan,Metropolitan,3,Part Suspended,Metropolitan Line: No service between King's Cross St. Pancras and Aldgate while emergency services deal with a casualty on the track. SEVERE DELAYS on the rest of the line.,RealTime
+2026-12-08T23:15:40Z,northern,Northern,10,Good Service,,
+2026-12-08T23:15:40Z,piccadilly,Piccadilly,10,Good Service,,
+2026-12-08T23:15:40Z,victoria,Victoria,10,Good Service,,
+2026-12-08T23:15:40Z,waterloo-city,Waterloo & City,10,Good Service,,
