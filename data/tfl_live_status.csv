@@ -57470,3 +57470,15 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-08T07:30:48Z,piccadilly,Piccadilly,10,Good Service,,
 2026-12-08T07:30:48Z,victoria,Victoria,10,Good Service,,
 2026-12-08T07:30:48Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-12-08T07:45:41Z,bakerloo,Bakerloo,9,Minor Delays,Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and MINOR DELAYS on the rest of the line while we fix a faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route.,RealTime
+2026-12-08T07:45:41Z,bakerloo,Bakerloo,3,Part Suspended,Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone and MINOR DELAYS on the rest of the line while we fix a faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route.,RealTime
+2026-12-08T07:45:41Z,central,Central,9,Minor Delays,Central Line: Minor delays due to train cancellations.,RealTime
+2026-12-08T07:45:41Z,circle,Circle,10,Good Service,,
+2026-12-08T07:45:41Z,district,District,10,Good Service,,
+2026-12-08T07:45:41Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-08T07:45:41Z,jubilee,Jubilee,6,Severe Delays,"Jubilee Line: Severe delays due to an earlier points failure at Neasden. Tickets are being accepted on London Buses and Thameslink, Mildmay line, Elizabeth line, C2C and DLR.",RealTime
+2026-12-08T07:45:41Z,metropolitan,Metropolitan,6,Severe Delays,"Metropolitan Line: Severe delays due to an earlier points failure at Neasden. Tickets are being accepted on London Buses, Lioness line, London Northwestern Railway, Chiltern Railway and Thameslink.",RealTime
+2026-12-08T07:45:41Z,northern,Northern,10,Good Service,,
+2026-12-08T07:45:41Z,piccadilly,Piccadilly,10,Good Service,,
+2026-12-08T07:45:41Z,victoria,Victoria,10,Good Service,,
+2026-12-08T07:45:41Z,waterloo-city,Waterloo & City,10,Good Service,,
