@@ -58086,3 +58086,14 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-08T20:45:38Z,piccadilly,Piccadilly,10,Good Service,,
 2026-12-08T20:45:38Z,victoria,Victoria,10,Good Service,,
 2026-12-08T20:45:38Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-12-08T20:56:31Z,bakerloo,Bakerloo,10,Good Service,,
+2026-12-08T20:56:31Z,central,Central,6,Severe Delays,"Central Line: Severe delays due to train cancellations. Tickets will be accepted on London Buses, Liberty line, Elizabeth line, Chiltern Railways, Great Western Railway and Greater Anglia services via any reasonable route.",RealTime
+2026-12-08T20:56:31Z,circle,Circle,10,Good Service,,
+2026-12-08T20:56:31Z,district,District,9,Minor Delays,District Line: Minor delays between Earl's Court and Wimbledon due to train cancellations. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-08T20:56:31Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-08T20:56:31Z,jubilee,Jubilee,10,Good Service,,
+2026-12-08T20:56:31Z,metropolitan,Metropolitan,10,Good Service,,
+2026-12-08T20:56:31Z,northern,Northern,10,Good Service,,
+2026-12-08T20:56:31Z,piccadilly,Piccadilly,10,Good Service,,
+2026-12-08T20:56:31Z,victoria,Victoria,10,Good Service,,
+2026-12-08T20:56:31Z,waterloo-city,Waterloo & City,10,Good Service,,
