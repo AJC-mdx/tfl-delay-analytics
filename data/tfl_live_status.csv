@@ -58174,3 +58174,14 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-08T22:30:52Z,piccadilly,Piccadilly,10,Good Service,,
 2026-12-08T22:30:52Z,victoria,Victoria,10,Good Service,,
 2026-12-08T22:30:52Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-12-08T22:45:41Z,bakerloo,Bakerloo,10,Good Service,,
+2026-12-08T22:45:41Z,central,Central,6,Severe Delays,"Central Line: Severe delays due to train cancellations. Tickets will be accepted on London Buses, Liberty line, Elizabeth line, Chiltern Railways, Great Western Railway and Greater Anglia services via any reasonable route.",RealTime
+2026-12-08T22:45:41Z,circle,Circle,10,Good Service,,
+2026-12-08T22:45:41Z,district,District,10,Good Service,,
+2026-12-08T22:45:41Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-08T22:45:41Z,jubilee,Jubilee,10,Good Service,,
+2026-12-08T22:45:41Z,metropolitan,Metropolitan,9,Minor Delays,Metropolitan Line: Minor delays between Moor Park and Watford due to train cancellations. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-08T22:45:41Z,northern,Northern,10,Good Service,,
+2026-12-08T22:45:41Z,piccadilly,Piccadilly,10,Good Service,,
+2026-12-08T22:45:41Z,victoria,Victoria,10,Good Service,,
+2026-12-08T22:45:41Z,waterloo-city,Waterloo & City,10,Good Service,,
