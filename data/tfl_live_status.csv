@@ -57141,3 +57141,15 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-08T00:15:36Z,piccadilly,Piccadilly,10,Good Service,,
 2026-12-08T00:15:36Z,victoria,Victoria,10,Good Service,,
 2026-12-08T00:15:36Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-12-08T00:30:48Z,bakerloo,Bakerloo,10,Good Service,,
+2026-12-08T00:30:48Z,central,Central,6,Severe Delays,Central Line: Severe delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. Tickets are being accepted on London Buses. MINOR DELAYS on the rest of the line.,RealTime
+2026-12-08T00:30:48Z,central,Central,9,Minor Delays,Central Line: Severe delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. Tickets are being accepted on London Buses. MINOR DELAYS on the rest of the line.,RealTime
+2026-12-08T00:30:48Z,circle,Circle,10,Good Service,,
+2026-12-08T00:30:48Z,district,District,10,Good Service,,
+2026-12-08T00:30:48Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-08T00:30:48Z,jubilee,Jubilee,10,Good Service,,
+2026-12-08T00:30:48Z,metropolitan,Metropolitan,6,Severe Delays,"Metropolitan Line: Severe delays between Moor Park and Amersham due to train cancellations. After the 23:18 departure from Amersham, the next southbound train will be at 00:50 and will terminate at Rickmansworth. Tickets are being accepted on Chiltern Railways. GOOD SERVICE on the rest of the line.",RealTime
+2026-12-08T00:30:48Z,northern,Northern,10,Good Service,,
+2026-12-08T00:30:48Z,piccadilly,Piccadilly,10,Good Service,,
+2026-12-08T00:30:48Z,victoria,Victoria,10,Good Service,,
+2026-12-08T00:30:48Z,waterloo-city,Waterloo & City,10,Good Service,,
