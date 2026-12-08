@@ -57877,3 +57877,14 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-08T16:01:07Z,piccadilly,Piccadilly,10,Good Service,,
 2026-12-08T16:01:07Z,victoria,Victoria,10,Good Service,,
 2026-12-08T16:01:07Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-12-08T16:15:35Z,bakerloo,Bakerloo,9,Minor Delays,Bakerloo Line: Minor delays due to an earlier faulty train at Wembley Central.,RealTime
+2026-12-08T16:15:35Z,central,Central,9,Minor Delays,Central Line: Minor delays due to train cancellations.,RealTime
+2026-12-08T16:15:35Z,circle,Circle,10,Good Service,,
+2026-12-08T16:15:35Z,district,District,9,Minor Delays,District Line: Minor delays between Tower Hill and Barking westbound only  due to an earlier customer incident at Upminster Bridge. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-08T16:15:35Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-08T16:15:35Z,jubilee,Jubilee,9,Minor Delays,Jubilee Line: Minor delays due to train cancellations.,RealTime
+2026-12-08T16:15:35Z,metropolitan,Metropolitan,10,Good Service,,
+2026-12-08T16:15:35Z,northern,Northern,10,Good Service,,
+2026-12-08T16:15:35Z,piccadilly,Piccadilly,10,Good Service,,
+2026-12-08T16:15:35Z,victoria,Victoria,10,Good Service,,
+2026-12-08T16:15:35Z,waterloo-city,Waterloo & City,10,Good Service,,
