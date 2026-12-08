@@ -57436,3 +57436,14 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-08T06:45:35Z,piccadilly,Piccadilly,10,Good Service,,
 2026-12-08T06:45:35Z,victoria,Victoria,10,Good Service,,
 2026-12-08T06:45:35Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-12-08T07:01:08Z,bakerloo,Bakerloo,10,Good Service,,
+2026-12-08T07:01:08Z,central,Central,10,Good Service,,
+2026-12-08T07:01:08Z,circle,Circle,10,Good Service,,
+2026-12-08T07:01:08Z,district,District,10,Good Service,,
+2026-12-08T07:01:08Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-08T07:01:08Z,jubilee,Jubilee,6,Severe Delays,"Jubilee Line: Severe delays due to an earlier points failure at Neasden. Tickets are being accepted on London Buses and Thameslink, Mildmay line, Elizabeth line, C2C and DLR.",RealTime
+2026-12-08T07:01:08Z,metropolitan,Metropolitan,6,Severe Delays,"Metropolitan Line: Severe delays between Wembley Park and Aldgate due to an earlier points failure at Neasden. Tickets are being accepted on London Buses, Lioness line, London Northwestern Railway, Chiltern Railway and Thameslink. GOOD SERVICE on the rest of the line.",RealTime
+2026-12-08T07:01:08Z,northern,Northern,10,Good Service,,
+2026-12-08T07:01:08Z,piccadilly,Piccadilly,10,Good Service,,
+2026-12-08T07:01:08Z,victoria,Victoria,10,Good Service,,
+2026-12-08T07:01:08Z,waterloo-city,Waterloo & City,10,Good Service,,
