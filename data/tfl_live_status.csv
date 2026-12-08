@@ -57696,3 +57696,15 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-08T12:01:06Z,piccadilly,Piccadilly,3,Part Suspended,Piccadilly Line: No service between Heathrow Terminals 2 & 3 and Heathrow Terminal 5 while we fix a points failure at Hatton Cross. Tickets are being accepted on London Buses and Elizabeth Line services. GOOD SERVICE on the rest of the line.,RealTime
 2026-12-08T12:01:06Z,victoria,Victoria,10,Good Service,,
 2026-12-08T12:01:06Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-12-08T12:15:42Z,bakerloo,Bakerloo,6,Severe Delays,Bakerloo Line: Severe delays due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route.,RealTime
+2026-12-08T12:15:42Z,central,Central,10,Good Service,,
+2026-12-08T12:15:42Z,circle,Circle,10,Good Service,,
+2026-12-08T12:15:42Z,district,District,10,Good Service,,
+2026-12-08T12:15:42Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-08T12:15:42Z,jubilee,Jubilee,9,Minor Delays,Jubilee Line: Minor delays due to train cancellations.,RealTime
+2026-12-08T12:15:42Z,metropolitan,Metropolitan,10,Good Service,,
+2026-12-08T12:15:42Z,northern,Northern,10,Good Service,,
+2026-12-08T12:15:42Z,piccadilly,Piccadilly,9,Minor Delays,Piccadilly Line: No service between Heathrow Terminals 2 & 3 and Heathrow Terminal 5 and MINOR DELAYS between Acton Town and Heathrow Terminals 2 & 3 while we fix a points failure at Hatton Cross. Tickets are being accepted on London Buses and Elizabeth Line services. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-08T12:15:42Z,piccadilly,Piccadilly,3,Part Suspended,Piccadilly Line: No service between Heathrow Terminals 2 & 3 and Heathrow Terminal 5 and MINOR DELAYS between Acton Town and Heathrow Terminals 2 & 3 while we fix a points failure at Hatton Cross. Tickets are being accepted on London Buses and Elizabeth Line services. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-08T12:15:42Z,victoria,Victoria,10,Good Service,,
+2026-12-08T12:15:42Z,waterloo-city,Waterloo & City,10,Good Service,,
