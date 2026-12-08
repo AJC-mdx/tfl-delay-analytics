@@ -57743,3 +57743,14 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-08T13:01:02Z,piccadilly,Piccadilly,6,Severe Delays,Piccadilly Line: Severe delays between Hatton Cross and Heathrow Terminals due to an earlier points failure at Hatton Cross. Tickets are being accepted on London Buses and Elizabeth Line services. GOOD SERVICE on the rest of the line.,RealTime
 2026-12-08T13:01:02Z,victoria,Victoria,10,Good Service,,
 2026-12-08T13:01:02Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-12-08T13:15:38Z,bakerloo,Bakerloo,6,Severe Delays,Bakerloo Line: Severe delays due to an earlier faulty train at Wembley Central. Tickets are being accepted on London Buses via any reasonable route.,RealTime
+2026-12-08T13:15:38Z,central,Central,9,Minor Delays,Central Line: Minor delays due to train cancellations.,RealTime
+2026-12-08T13:15:38Z,circle,Circle,10,Good Service,,
+2026-12-08T13:15:38Z,district,District,10,Good Service,,
+2026-12-08T13:15:38Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-08T13:15:38Z,jubilee,Jubilee,9,Minor Delays,Jubilee Line: Minor delays due to train cancellations.,RealTime
+2026-12-08T13:15:38Z,metropolitan,Metropolitan,10,Good Service,,
+2026-12-08T13:15:38Z,northern,Northern,10,Good Service,,
+2026-12-08T13:15:38Z,piccadilly,Piccadilly,9,Minor Delays,Piccadilly Line: Minor delays between Acton Town and Heathrow Terminal 5 eastbound only due to an earlier points failure at Hatton Cross. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-08T13:15:38Z,victoria,Victoria,10,Good Service,,
+2026-12-08T13:15:38Z,waterloo-city,Waterloo & City,10,Good Service,,
