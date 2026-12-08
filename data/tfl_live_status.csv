@@ -57164,3 +57164,14 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-08T00:45:36Z,piccadilly,Piccadilly,10,Good Service,,
 2026-12-08T00:45:36Z,victoria,Victoria,10,Good Service,,
 2026-12-08T00:45:36Z,waterloo-city,Waterloo & City,20,Service Closed,Waterloo and City Line: Service will resume at 06:00.,RealTime
+2026-12-08T01:00:59Z,bakerloo,Bakerloo,10,Good Service,,
+2026-12-08T01:00:59Z,central,Central,6,Severe Delays,Central Line: Severe delays due to train cancellations. Tickets are being accepted on London Buses.,RealTime
+2026-12-08T01:00:59Z,circle,Circle,10,Good Service,,
+2026-12-08T01:00:59Z,district,District,10,Good Service,,
+2026-12-08T01:00:59Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-08T01:00:59Z,jubilee,Jubilee,10,Good Service,,
+2026-12-08T01:00:59Z,metropolitan,Metropolitan,6,Severe Delays,"Metropolitan Line: Severe delays between Moor Park and Amersham due to train cancellations. After the 23:18 departure from Amersham, the next southbound train will be at 00:50 and will terminate at Rickmansworth. Tickets are being accepted on Chiltern Railways. GOOD SERVICE on the rest of the line.",RealTime
+2026-12-08T01:00:59Z,northern,Northern,10,Good Service,,
+2026-12-08T01:00:59Z,piccadilly,Piccadilly,10,Good Service,,
+2026-12-08T01:00:59Z,victoria,Victoria,10,Good Service,,
+2026-12-08T01:00:59Z,waterloo-city,Waterloo & City,20,Service Closed,Waterloo and City Line: Service will resume at 06:00.,RealTime
