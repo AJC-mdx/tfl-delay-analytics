@@ -57398,3 +57398,16 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-08T06:00:59Z,piccadilly,Piccadilly,10,Good Service,,
 2026-12-08T06:00:59Z,victoria,Victoria,10,Good Service,,
 2026-12-08T06:00:59Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-12-08T06:15:40Z,bakerloo,Bakerloo,10,Good Service,,
+2026-12-08T06:15:40Z,central,Central,10,Good Service,,
+2026-12-08T06:15:40Z,circle,Circle,10,Good Service,,
+2026-12-08T06:15:40Z,district,District,10,Good Service,,
+2026-12-08T06:15:40Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-08T06:15:40Z,jubilee,Jubilee,6,Severe Delays,"Jubilee Line: No service between Willesden Green and Stanmore while we fix a points failure at Neasden. Tickets are being accepted on London Buses and Thameslink, Mildmay line, Elizabeth line, C2C and DLR. SEVERE DELAYS on the rest of the line.",RealTime
+2026-12-08T06:15:40Z,jubilee,Jubilee,3,Part Suspended,"Jubilee Line: No service between Willesden Green and Stanmore while we fix a points failure at Neasden. Tickets are being accepted on London Buses and Thameslink, Mildmay line, Elizabeth line, C2C and DLR. SEVERE DELAYS on the rest of the line.",RealTime
+2026-12-08T06:15:40Z,metropolitan,Metropolitan,6,Severe Delays,"Metropolitan Line: No service between Wembley Park and Aldgate while we fix a points failure at Neasden. Tickets are being accepted on London Buses, Lioness line, London Northwestern Railway, Chiltern Railway and Thameslink. SEVERE DELAYS on the rest of the line.",RealTime
+2026-12-08T06:15:40Z,metropolitan,Metropolitan,3,Part Suspended,"Metropolitan Line: No service between Wembley Park and Aldgate while we fix a points failure at Neasden. Tickets are being accepted on London Buses, Lioness line, London Northwestern Railway, Chiltern Railway and Thameslink. SEVERE DELAYS on the rest of the line.",RealTime
+2026-12-08T06:15:40Z,northern,Northern,10,Good Service,,
+2026-12-08T06:15:40Z,piccadilly,Piccadilly,10,Good Service,,
+2026-12-08T06:15:40Z,victoria,Victoria,10,Good Service,,
+2026-12-08T06:15:40Z,waterloo-city,Waterloo & City,10,Good Service,,
