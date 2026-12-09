@@ -58923,3 +58923,14 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-09T15:01:02Z,piccadilly,Piccadilly,10,Good Service,,
 2026-12-09T15:01:02Z,victoria,Victoria,10,Good Service,,
 2026-12-09T15:01:02Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-12-09T15:15:41Z,bakerloo,Bakerloo,10,Good Service,,
+2026-12-09T15:15:41Z,central,Central,9,Minor Delays,Central Line: Minor delays due to an earlier signal failure at Queensway.,RealTime
+2026-12-09T15:15:41Z,circle,Circle,10,Good Service,,
+2026-12-09T15:15:41Z,district,District,10,Good Service,,
+2026-12-09T15:15:41Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-09T15:15:41Z,jubilee,Jubilee,10,Good Service,,
+2026-12-09T15:15:41Z,metropolitan,Metropolitan,10,Good Service,,
+2026-12-09T15:15:41Z,northern,Northern,10,Good Service,,
+2026-12-09T15:15:41Z,piccadilly,Piccadilly,6,Severe Delays,Piccadilly Line: Severe delays between Rayners Lane and Uxbridge due to earlier shortage of available trains caused by significant leaf fall. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-09T15:15:41Z,victoria,Victoria,10,Good Service,,
+2026-12-09T15:15:41Z,waterloo-city,Waterloo & City,10,Good Service,,
