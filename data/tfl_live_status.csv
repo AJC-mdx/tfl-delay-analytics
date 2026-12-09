@@ -59115,3 +59115,15 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-09T19:15:41Z,piccadilly,Piccadilly,3,Part Suspended,Piccadilly Line: No service between Rayners Lane and Uxbridge for the rest of the day to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.,RealTime
 2026-12-09T19:15:41Z,victoria,Victoria,10,Good Service,,
 2026-12-09T19:15:41Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-12-09T19:22:05Z,bakerloo,Bakerloo,10,Good Service,,
+2026-12-09T19:22:05Z,central,Central,6,Severe Delays,Central Line: Severe delays between North Acton and Ealing Broadway/West Ruislip and Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line.,RealTime
+2026-12-09T19:22:05Z,central,Central,9,Minor Delays,Central Line: Severe delays between North Acton and Ealing Broadway/West Ruislip and Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. MINOR DELAYS on the rest of the line.,RealTime
+2026-12-09T19:22:05Z,circle,Circle,10,Good Service,,
+2026-12-09T19:22:05Z,district,District,9,Minor Delays,District Line: Minor delays between Earl's Court and Ealing Broadway/Richmond and MINOR DELYAS between Barking and Upminster due to train cancellations.,RealTime
+2026-12-09T19:22:05Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-09T19:22:05Z,jubilee,Jubilee,9,Minor Delays,Jubilee Line: Minor delays due to train cancellations.,RealTime
+2026-12-09T19:22:05Z,metropolitan,Metropolitan,10,Good Service,,
+2026-12-09T19:22:05Z,northern,Northern,10,Good Service,,
+2026-12-09T19:22:05Z,piccadilly,Piccadilly,3,Part Suspended,Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-09T19:22:05Z,victoria,Victoria,10,Good Service,,
+2026-12-09T19:22:05Z,waterloo-city,Waterloo & City,10,Good Service,,
