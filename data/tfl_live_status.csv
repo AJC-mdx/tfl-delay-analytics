@@ -58287,3 +58287,16 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-09T00:45:38Z,piccadilly,Piccadilly,10,Good Service,,
 2026-12-09T00:45:38Z,victoria,Victoria,10,Good Service,,
 2026-12-09T00:45:38Z,waterloo-city,Waterloo & City,20,Service Closed,Waterloo and City Line: Service will resume at 06:00.,RealTime
+2026-12-09T01:00:58Z,bakerloo,Bakerloo,3,Part Suspended,Bakerloo Line: No service between Queen's Park and Harrow & Wealdstone while we fix a points failure at Stonebridge Park. London Buses are accepting valid tickets via any reasonable route. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-09T01:00:58Z,central,Central,6,Severe Delays,"Central Line: Severe delays due to train cancellations. Tickets will be accepted on London Buses, Liberty line, Elizabeth line, Chiltern Railways, Great Western Railway and Greater Anglia services via any reasonable route.",RealTime
+2026-12-09T01:00:58Z,circle,Circle,2,Suspended,Circle Line: No service while emergency services deal with a casualty on the track. London Buses are accepting valid tickets via any reasonable route.,RealTime
+2026-12-09T01:00:58Z,district,District,10,Good Service,,
+2026-12-09T01:00:58Z,hammersmith-city,Hammersmith & City,6,Severe Delays,"Hammersmith and City Line: No service between King's Cross St. Pancras and Barking while emergency services deal with a casualty on the track. SEVERE DELAYS on the rest of the line. London Buses, DLR and Elizabeth line are accepting valid tickets via any reasonable route.",RealTime
+2026-12-09T01:00:58Z,hammersmith-city,Hammersmith & City,3,Part Suspended,"Hammersmith and City Line: No service between King's Cross St. Pancras and Barking while emergency services deal with a casualty on the track. SEVERE DELAYS on the rest of the line. London Buses, DLR and Elizabeth line are accepting valid tickets via any reasonable route.",RealTime
+2026-12-09T01:00:58Z,jubilee,Jubilee,10,Good Service,,
+2026-12-09T01:00:58Z,metropolitan,Metropolitan,6,Severe Delays,"Metropolitan Line: No service between King's Cross St. Pancras and Aldgate while emergency services deal with a casualty on the track. SEVERE DELAYS on the rest of the line. London Buses, Chiltern Railways, Thameslink and Lioness line are accepting valid tickets via any reasonable route.",RealTime
+2026-12-09T01:00:58Z,metropolitan,Metropolitan,3,Part Suspended,"Metropolitan Line: No service between King's Cross St. Pancras and Aldgate while emergency services deal with a casualty on the track. SEVERE DELAYS on the rest of the line. London Buses, Chiltern Railways, Thameslink and Lioness line are accepting valid tickets via any reasonable route.",RealTime
+2026-12-09T01:00:58Z,northern,Northern,10,Good Service,,
+2026-12-09T01:00:58Z,piccadilly,Piccadilly,10,Good Service,,
+2026-12-09T01:00:58Z,victoria,Victoria,10,Good Service,,
+2026-12-09T01:00:58Z,waterloo-city,Waterloo & City,20,Service Closed,Waterloo and City Line: Service will resume at 06:00.,RealTime
