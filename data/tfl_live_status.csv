@@ -58742,3 +58742,14 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-09T11:01:04Z,piccadilly,Piccadilly,3,Part Suspended,Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.,RealTime
 2026-12-09T11:01:04Z,victoria,Victoria,10,Good Service,,
 2026-12-09T11:01:04Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-12-09T11:15:37Z,bakerloo,Bakerloo,10,Good Service,,
+2026-12-09T11:15:37Z,central,Central,6,Severe Delays,"Central Line: Severe delays while we fix a signal failure at Queensway. Tickets are being accepted on London Buses, Elizabeth Line, Chiltern Railways and Greater Anglia services via any reasonable route.",RealTime
+2026-12-09T11:15:37Z,circle,Circle,10,Good Service,,
+2026-12-09T11:15:37Z,district,District,10,Good Service,,
+2026-12-09T11:15:37Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-09T11:15:37Z,jubilee,Jubilee,10,Good Service,,
+2026-12-09T11:15:37Z,metropolitan,Metropolitan,10,Good Service,,
+2026-12-09T11:15:37Z,northern,Northern,10,Good Service,,
+2026-12-09T11:15:37Z,piccadilly,Piccadilly,3,Part Suspended,Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-09T11:15:37Z,victoria,Victoria,10,Good Service,,
+2026-12-09T11:15:37Z,waterloo-city,Waterloo & City,10,Good Service,,
