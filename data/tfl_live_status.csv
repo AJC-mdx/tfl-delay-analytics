@@ -59186,3 +59186,14 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-09T20:30:52Z,piccadilly,Piccadilly,3,Part Suspended,Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.,RealTime
 2026-12-09T20:30:52Z,victoria,Victoria,10,Good Service,,
 2026-12-09T20:30:52Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-12-09T20:45:39Z,bakerloo,Bakerloo,10,Good Service,,
+2026-12-09T20:45:39Z,central,Central,6,Severe Delays,"Central Line: Severe delays due to train cancellations. Tickets are being accepted via any reasonable route on London Buses, London Overground, Elizabeth Line, Chiltern Railways and greater Anglia services.",RealTime
+2026-12-09T20:45:39Z,circle,Circle,9,Minor Delays,Circle Line: Minor delays clockwise only due to an earlier person ill on a train at South Kensington. GOOD SERVICE anticlockwise,RealTime
+2026-12-09T20:45:39Z,district,District,9,Minor Delays,District Line: Minor delays between South Kensington and Richmond/Ealing Broadway while we help a person ill on a train. MINOR DELAYS between Upminster and Barking due to train cancellations. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-09T20:45:39Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-09T20:45:39Z,jubilee,Jubilee,10,Good Service,,
+2026-12-09T20:45:39Z,metropolitan,Metropolitan,10,Good Service,,
+2026-12-09T20:45:39Z,northern,Northern,6,Severe Delays,Northern Line: Severe delays between Kennington and Camden Town via Bank northbound only due to an earlier faulty train at Kennington. Tickets will be accepted on London Buses and Southeastern services. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-09T20:45:39Z,piccadilly,Piccadilly,3,Part Suspended,Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-09T20:45:39Z,victoria,Victoria,10,Good Service,,
+2026-12-09T20:45:39Z,waterloo-city,Waterloo & City,10,Good Service,,
