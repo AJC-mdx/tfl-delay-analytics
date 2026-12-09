@@ -59197,3 +59197,14 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-09T20:45:39Z,piccadilly,Piccadilly,3,Part Suspended,Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.,RealTime
 2026-12-09T20:45:39Z,victoria,Victoria,10,Good Service,,
 2026-12-09T20:45:39Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-12-09T21:00:57Z,bakerloo,Bakerloo,10,Good Service,,
+2026-12-09T21:00:57Z,central,Central,6,Severe Delays,"Central Line: Severe delays due to train cancellations. Tickets are being accepted via any reasonable route on London Buses, London Overground, Elizabeth Line, Chiltern Railways and greater Anglia services.",RealTime
+2026-12-09T21:00:57Z,circle,Circle,10,Good Service,,
+2026-12-09T21:00:57Z,district,District,9,Minor Delays,District Line: Minor delays between South Kensington and Richmond/Ealing Broadway while we help a person ill on a train. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-09T21:00:57Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-09T21:00:57Z,jubilee,Jubilee,10,Good Service,,
+2026-12-09T21:00:57Z,metropolitan,Metropolitan,10,Good Service,,
+2026-12-09T21:00:57Z,northern,Northern,6,Severe Delays,Northern Line: Severe delays between Kennington and Camden Town via Bank northbound only due to an earlier faulty train at Kennington. Tickets will be accepted on London Buses and Southeastern services. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-09T21:00:57Z,piccadilly,Piccadilly,3,Part Suspended,Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-09T21:00:57Z,victoria,Victoria,10,Good Service,,
+2026-12-09T21:00:57Z,waterloo-city,Waterloo & City,10,Good Service,,
