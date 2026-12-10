@@ -59707,3 +59707,16 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-10T07:30:47Z,piccadilly,Piccadilly,3,Part Suspended,Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.,RealTime
 2026-12-10T07:30:47Z,victoria,Victoria,10,Good Service,,
 2026-12-10T07:30:47Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-12-10T07:45:35Z,bakerloo,Bakerloo,9,Minor Delays,Bakerloo Line: Severe delays between Queen's Park and Harrow & Wealdstone and MINOR DELAYS on the rest of the line delays due to train cancellations.,RealTime
+2026-12-10T07:45:35Z,bakerloo,Bakerloo,6,Severe Delays,Bakerloo Line: Severe delays between Queen's Park and Harrow & Wealdstone and MINOR DELAYS on the rest of the line delays due to train cancellations.,RealTime
+2026-12-10T07:45:35Z,central,Central,9,Minor Delays,Central Line: Minor delays due to train cancellations.,RealTime
+2026-12-10T07:45:35Z,circle,Circle,10,Good Service,,
+2026-12-10T07:45:35Z,district,District,6,Severe Delays,"District Line: No service between Wimbledon and Wimbledon Park, and SEVERE DELAYS between Earl's Court and Wimbledon Park while we fix a signal failure at Wimbledon. GOOD SERVICE on the rest of the line.  Tickets are being accepted on London Buses, South Western Railway and Mildmay Line.",RealTime
+2026-12-10T07:45:35Z,district,District,3,Part Suspended,"District Line: No service between Wimbledon and Wimbledon Park, and SEVERE DELAYS between Earl's Court and Wimbledon Park while we fix a signal failure at Wimbledon. GOOD SERVICE on the rest of the line.  Tickets are being accepted on London Buses, South Western Railway and Mildmay Line.",RealTime
+2026-12-10T07:45:35Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-10T07:45:35Z,jubilee,Jubilee,10,Good Service,,
+2026-12-10T07:45:35Z,metropolitan,Metropolitan,10,Good Service,,
+2026-12-10T07:45:35Z,northern,Northern,10,Good Service,,
+2026-12-10T07:45:35Z,piccadilly,Piccadilly,3,Part Suspended,Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-10T07:45:35Z,victoria,Victoria,10,Good Service,,
+2026-12-10T07:45:35Z,waterloo-city,Waterloo & City,10,Good Service,,
