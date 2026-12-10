@@ -59656,3 +59656,17 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-10T06:30:52Z,piccadilly,Piccadilly,3,Part Suspended,Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. MINOR DELAYS between Acton Town and Heathrow terminals due to train cancellations.GOOD SERVICE on the rest of the line.,RealTime
 2026-12-10T06:30:52Z,victoria,Victoria,10,Good Service,,
 2026-12-10T06:30:52Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-12-10T06:45:37Z,bakerloo,Bakerloo,10,Good Service,,
+2026-12-10T06:45:37Z,central,Central,10,Good Service,,
+2026-12-10T06:45:37Z,circle,Circle,10,Good Service,,
+2026-12-10T06:45:37Z,district,District,9,Minor Delays,"District Line: No service between Parsons Green and Wimbledon while we fix a signal failure at Wimbledon. SEVERE DELAYS between Whitechapel and Upminster eastbound only and MINDOR DELAYS between Earl's Court and Ealing Broadway / Richmond / Parsons Green due to train cancellations. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Buses, and Mildmay Line.",RealTime
+2026-12-10T06:45:37Z,district,District,6,Severe Delays,"District Line: No service between Parsons Green and Wimbledon while we fix a signal failure at Wimbledon. SEVERE DELAYS between Whitechapel and Upminster eastbound only and MINDOR DELAYS between Earl's Court and Ealing Broadway / Richmond / Parsons Green due to train cancellations. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Buses, and Mildmay Line.",RealTime
+2026-12-10T06:45:37Z,district,District,3,Part Suspended,"District Line: No service between Parsons Green and Wimbledon while we fix a signal failure at Wimbledon. SEVERE DELAYS between Whitechapel and Upminster eastbound only and MINDOR DELAYS between Earl's Court and Ealing Broadway / Richmond / Parsons Green due to train cancellations. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Buses, and Mildmay Line.",RealTime
+2026-12-10T06:45:37Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-10T06:45:37Z,jubilee,Jubilee,10,Good Service,,
+2026-12-10T06:45:37Z,metropolitan,Metropolitan,9,Minor Delays,Metropolitan Line: Minor delays between Moor Park and Watford due to train cancellations. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-10T06:45:37Z,northern,Northern,10,Good Service,,
+2026-12-10T06:45:37Z,piccadilly,Piccadilly,3,Part Suspended,Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. MINOR DELAYS between Acton Town and Heathrow Terminals due to train cancellations.GOOD SERVICE on the rest of the line.,RealTime
+2026-12-10T06:45:37Z,piccadilly,Piccadilly,9,Minor Delays,Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. MINOR DELAYS between Acton Town and Heathrow Terminals due to train cancellations.GOOD SERVICE on the rest of the line.,RealTime
+2026-12-10T06:45:37Z,victoria,Victoria,10,Good Service,,
+2026-12-10T06:45:37Z,waterloo-city,Waterloo & City,10,Good Service,,
