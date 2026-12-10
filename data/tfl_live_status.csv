@@ -59911,3 +59911,15 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-10T11:30:53Z,piccadilly,Piccadilly,3,Part Suspended,Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.,RealTime
 2026-12-10T11:30:53Z,victoria,Victoria,10,Good Service,,
 2026-12-10T11:30:53Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-12-10T11:45:39Z,bakerloo,Bakerloo,10,Good Service,,
+2026-12-10T11:45:39Z,central,Central,6,Severe Delays,"Central Line: Severe delays between North Acton and Ealing Broadway/West Ruislip, and between Leytonstone and Epping/Hainault via Newbury Park and MINOR DELAYS on the rest of the line due to train cancellations.",RealTime
+2026-12-10T11:45:39Z,central,Central,9,Minor Delays,"Central Line: Severe delays between North Acton and Ealing Broadway/West Ruislip, and between Leytonstone and Epping/Hainault via Newbury Park and MINOR DELAYS on the rest of the line due to train cancellations.",RealTime
+2026-12-10T11:45:39Z,circle,Circle,10,Good Service,,
+2026-12-10T11:45:39Z,district,District,6,Severe Delays,"District Line: Severe delays between Earl's Court and Wimbledon due to an earlier signal failure at Wimbledon. Tickets are being accepted on London Buses, South Western Railway and Mildmay Line. GOOD SERVICE on the rest of the line.",RealTime
+2026-12-10T11:45:39Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-10T11:45:39Z,jubilee,Jubilee,10,Good Service,,
+2026-12-10T11:45:39Z,metropolitan,Metropolitan,10,Good Service,,
+2026-12-10T11:45:39Z,northern,Northern,10,Good Service,,
+2026-12-10T11:45:39Z,piccadilly,Piccadilly,3,Part Suspended,Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-10T11:45:39Z,victoria,Victoria,10,Good Service,,
+2026-12-10T11:45:39Z,waterloo-city,Waterloo & City,10,Good Service,,
