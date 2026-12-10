@@ -59356,3 +59356,16 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-10T00:01:05Z,piccadilly,Piccadilly,3,Part Suspended,Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS between Acton Town and Rayners Lane due to unavailability of Depot staff and GOOD SERVICE on the rest of the line.,RealTime
 2026-12-10T00:01:05Z,victoria,Victoria,10,Good Service,,
 2026-12-10T00:01:05Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-12-10T00:15:38Z,bakerloo,Bakerloo,10,Good Service,,
+2026-12-10T00:15:38Z,central,Central,6,Severe Delays,"Central Line: Severe delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. Tickets are being accepted via any reasonable route on London Buses, London Overground, Elizabeth Line, Chiltern Railways and Greater Anglia services. MINOR DELAYS on the rest of the line.",RealTime
+2026-12-10T00:15:38Z,central,Central,9,Minor Delays,"Central Line: Severe delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. Tickets are being accepted via any reasonable route on London Buses, London Overground, Elizabeth Line, Chiltern Railways and Greater Anglia services. MINOR DELAYS on the rest of the line.",RealTime
+2026-12-10T00:15:38Z,circle,Circle,10,Good Service,,
+2026-12-10T00:15:38Z,district,District,10,Good Service,,
+2026-12-10T00:15:38Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-10T00:15:38Z,jubilee,Jubilee,10,Good Service,,
+2026-12-10T00:15:38Z,metropolitan,Metropolitan,10,Good Service,,
+2026-12-10T00:15:38Z,northern,Northern,10,Good Service,,
+2026-12-10T00:15:38Z,piccadilly,Piccadilly,6,Severe Delays,Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS between Acton Town and Rayners Lane due to unavailability of Depot staff and GOOD SERVICE on the rest of the line.,RealTime
+2026-12-10T00:15:38Z,piccadilly,Piccadilly,3,Part Suspended,Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. SEVERE DELAYS between Acton Town and Rayners Lane due to unavailability of Depot staff and GOOD SERVICE on the rest of the line.,RealTime
+2026-12-10T00:15:38Z,victoria,Victoria,10,Good Service,,
+2026-12-10T00:15:38Z,waterloo-city,Waterloo & City,10,Good Service,,
