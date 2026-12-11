@@ -60814,3 +60814,14 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-11T07:30:49Z,piccadilly,Piccadilly,10,Good Service,,
 2026-12-11T07:30:49Z,victoria,Victoria,10,Good Service,,
 2026-12-11T07:30:49Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-12-11T07:45:45Z,bakerloo,Bakerloo,6,Severe Delays,Bakerloo Line: Severe delays between Queen's Park and Elephant & Castle while we deal with a customer incident at Piccadilly Circus. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Buses via any reasonable route.,RealTime
+2026-12-11T07:45:45Z,central,Central,9,Minor Delays,Central Line: Minor delays due to train cancellations.,RealTime
+2026-12-11T07:45:45Z,circle,Circle,10,Good Service,,
+2026-12-11T07:45:45Z,district,District,10,Good Service,,
+2026-12-11T07:45:45Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-11T07:45:45Z,jubilee,Jubilee,10,Good Service,,
+2026-12-11T07:45:45Z,metropolitan,Metropolitan,9,Minor Delays,Metropolitan Line: Minor delays between Moor Park and Watford due to train cancellations. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-11T07:45:45Z,northern,Northern,10,Good Service,,
+2026-12-11T07:45:45Z,piccadilly,Piccadilly,10,Good Service,,
+2026-12-11T07:45:45Z,victoria,Victoria,10,Good Service,,
+2026-12-11T07:45:45Z,waterloo-city,Waterloo & City,10,Good Service,,
