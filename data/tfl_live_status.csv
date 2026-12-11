@@ -61015,3 +61015,14 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-11T12:01:07Z,piccadilly,Piccadilly,10,Good Service,,
 2026-12-11T12:01:07Z,victoria,Victoria,10,Good Service,,
 2026-12-11T12:01:07Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-12-11T12:15:36Z,bakerloo,Bakerloo,10,Good Service,,
+2026-12-11T12:15:36Z,central,Central,9,Minor Delays,Central Line: Minor delays due to train cancellations.,RealTime
+2026-12-11T12:15:36Z,circle,Circle,9,Minor Delays,Circle Line: Minor delays anticlockwise only due to train cancellations. GOOD SERVICE clockwise.,RealTime
+2026-12-11T12:15:36Z,district,District,10,Good Service,,
+2026-12-11T12:15:36Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-11T12:15:36Z,jubilee,Jubilee,10,Good Service,,
+2026-12-11T12:15:36Z,metropolitan,Metropolitan,9,Minor Delays,Metropolitan Line: Minor delays between Moor Park and Watford due to train cancellations. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-11T12:15:36Z,northern,Northern,10,Good Service,,
+2026-12-11T12:15:36Z,piccadilly,Piccadilly,10,Good Service,,
+2026-12-11T12:15:36Z,victoria,Victoria,10,Good Service,,
+2026-12-11T12:15:36Z,waterloo-city,Waterloo & City,10,Good Service,,
