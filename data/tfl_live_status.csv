@@ -61460,3 +61460,14 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-11T21:45:41Z,piccadilly,Piccadilly,10,Good Service,,
 2026-12-11T21:45:41Z,victoria,Victoria,10,Good Service,,
 2026-12-11T21:45:41Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-12-11T22:01:02Z,bakerloo,Bakerloo,10,Good Service,,
+2026-12-11T22:01:02Z,central,Central,9,Minor Delays,Central Line: Minor delays due to train cancellations.,RealTime
+2026-12-11T22:01:02Z,circle,Circle,6,Severe Delays,Circle Line: Severe delays due to an earlier trespasser on the track at Shepherd's Bush Market. London Buses are accepting valid tickets via any reasonable route.,RealTime
+2026-12-11T22:01:02Z,district,District,10,Good Service,,
+2026-12-11T22:01:02Z,hammersmith-city,Hammersmith & City,6,Severe Delays,"Hammersmith and City Line: Severe delays due to an earlier trespasser on the track at Shepherd's Bush Market. London Buses DLR, Elizabeth line and C2C are accepting valid tickets via any reasonable route.",RealTime
+2026-12-11T22:01:02Z,jubilee,Jubilee,10,Good Service,,
+2026-12-11T22:01:02Z,metropolitan,Metropolitan,6,Severe Delays,Metropolitan Line: Severe delays between Baker Street and Aldgate due to an earlier trespasser on the track Shepherd's Bush Market. London Buses are accepting valid tickets via any reasonable route. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-11T22:01:02Z,northern,Northern,10,Good Service,,
+2026-12-11T22:01:02Z,piccadilly,Piccadilly,10,Good Service,,
+2026-12-11T22:01:02Z,victoria,Victoria,10,Good Service,,
+2026-12-11T22:01:02Z,waterloo-city,Waterloo & City,10,Good Service,,
