@@ -61493,3 +61493,14 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-11T22:30:49Z,piccadilly,Piccadilly,10,Good Service,,
 2026-12-11T22:30:49Z,victoria,Victoria,10,Good Service,,
 2026-12-11T22:30:49Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-12-11T22:45:37Z,bakerloo,Bakerloo,10,Good Service,,
+2026-12-11T22:45:37Z,central,Central,9,Minor Delays,Central Line: Minor delays due to train cancellations.,RealTime
+2026-12-11T22:45:37Z,circle,Circle,10,Good Service,,
+2026-12-11T22:45:37Z,district,District,10,Good Service,,
+2026-12-11T22:45:37Z,hammersmith-city,Hammersmith & City,9,Minor Delays,Hammersmith and City Line: Minor delays due to an earlier trespasser on the track at Shepherd's Bush Market.,RealTime
+2026-12-11T22:45:37Z,jubilee,Jubilee,10,Good Service,,
+2026-12-11T22:45:37Z,metropolitan,Metropolitan,9,Minor Delays,Metropolitan Line: Minor delays between Baker Street and Aldgate due to an earlier trespasser on the track Shepherd's Bush Market. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-11T22:45:37Z,northern,Northern,10,Good Service,,
+2026-12-11T22:45:37Z,piccadilly,Piccadilly,10,Good Service,,
+2026-12-11T22:45:37Z,victoria,Victoria,10,Good Service,,
+2026-12-11T22:45:37Z,waterloo-city,Waterloo & City,10,Good Service,,
