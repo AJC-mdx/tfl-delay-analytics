@@ -61735,3 +61735,14 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-12T04:00:55Z,piccadilly,Piccadilly,10,Good Service,,
 2026-12-12T04:00:55Z,victoria,Victoria,10,Good Service,,
 2026-12-12T04:00:55Z,waterloo-city,Waterloo & City,20,Service Closed,Waterloo and City Line: Service will resume at 06:00 on Monday.,RealTime
+2026-12-12T04:15:36Z,bakerloo,Bakerloo,10,Good Service,,
+2026-12-12T04:15:36Z,central,Central,10,Good Service,,
+2026-12-12T04:15:36Z,circle,Circle,10,Good Service,,
+2026-12-12T04:15:36Z,district,District,10,Good Service,,
+2026-12-12T04:15:36Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-12T04:15:36Z,jubilee,Jubilee,10,Good Service,,
+2026-12-12T04:15:36Z,metropolitan,Metropolitan,10,Good Service,,
+2026-12-12T04:15:36Z,northern,Northern,10,Good Service,,
+2026-12-12T04:15:36Z,piccadilly,Piccadilly,10,Good Service,,
+2026-12-12T04:15:36Z,victoria,Victoria,10,Good Service,,
+2026-12-12T04:15:36Z,waterloo-city,Waterloo & City,4,Planned Closure,"Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day.",Information
