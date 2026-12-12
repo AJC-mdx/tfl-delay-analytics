@@ -61801,3 +61801,15 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-12T05:30:49Z,piccadilly,Piccadilly,10,Good Service,,
 2026-12-12T05:30:49Z,victoria,Victoria,10,Good Service,,
 2026-12-12T05:30:49Z,waterloo-city,Waterloo & City,4,Planned Closure,"Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day.",Information
+2026-12-12T05:45:37Z,bakerloo,Bakerloo,10,Good Service,,
+2026-12-12T05:45:37Z,central,Central,10,Good Service,,
+2026-12-12T05:45:37Z,circle,Circle,3,Part Suspended,Circle Line: No service between Edgware Road and Aldgate clockwise only while due to an earlier faulty train at Bromley-by-Bow Road. London Buses are accepting valid tickets via any reasonable route. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-12T05:45:37Z,district,District,6,Severe Delays,District Line: Severe delays between Upminster and Earl's Court westbound only due to an earlier faulty train at Bow Road. London Buses are accepting valid tickets via any reasonable route. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-12T05:45:37Z,hammersmith-city,Hammersmith & City,6,Severe Delays,Hammersmith and City Line: Severe delays between Barking and Hammersmith westbound only while we fix a faulty train at Bromley-By-Bow. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-12T05:45:37Z,hammersmith-city,Hammersmith & City,6,Severe Delays,"Hammersmith and City Line: Severe delays between Barking and Hammersmith westbound only due to an earlier faulty train at Bromley-By-Bow. London Buses, DLR, Elizabeth line and C2C are accepting valid tickets via any reasonable route. GOOD SERVICE on the rest of the line.",RealTime
+2026-12-12T05:45:37Z,jubilee,Jubilee,10,Good Service,,
+2026-12-12T05:45:37Z,metropolitan,Metropolitan,10,Good Service,,
+2026-12-12T05:45:37Z,northern,Northern,10,Good Service,,
+2026-12-12T05:45:37Z,piccadilly,Piccadilly,10,Good Service,,
+2026-12-12T05:45:37Z,victoria,Victoria,10,Good Service,,
+2026-12-12T05:45:37Z,waterloo-city,Waterloo & City,4,Planned Closure,"Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day.",Information
