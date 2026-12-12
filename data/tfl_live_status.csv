@@ -61824,3 +61824,14 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-12T06:00:57Z,piccadilly,Piccadilly,10,Good Service,,
 2026-12-12T06:00:57Z,victoria,Victoria,10,Good Service,,
 2026-12-12T06:00:57Z,waterloo-city,Waterloo & City,4,Planned Closure,"Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day.",Information
+2026-12-12T06:15:38Z,bakerloo,Bakerloo,10,Good Service,,
+2026-12-12T06:15:38Z,central,Central,10,Good Service,,
+2026-12-12T06:15:38Z,circle,Circle,6,Severe Delays,Circle Line: Severe delays clockwise only due to an earlier faulty train at Bromley-by-Bow. London Buses are accepting valid tickets via any reasonable route. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-12T06:15:38Z,district,District,6,Severe Delays,"District Line: Severe delays between Upminster and Earl's Court westbound only due to an earlier faulty train at Bromley-by-Bow. London Buses, Elizabeth line, C2C and DLR are accepting valid tickets via any reasonable route. GOOD SERVICE on the rest of the line.",RealTime
+2026-12-12T06:15:38Z,hammersmith-city,Hammersmith & City,6,Severe Delays,"Hammersmith and City Line: Severe delays due to an earlier faulty train at Bromley-By-Bow. London Buses, Elizabeth line, DLR and C2C are accepting valid tickets via any reasonable route.",RealTime
+2026-12-12T06:15:38Z,jubilee,Jubilee,10,Good Service,,
+2026-12-12T06:15:38Z,metropolitan,Metropolitan,10,Good Service,,
+2026-12-12T06:15:38Z,northern,Northern,10,Good Service,,
+2026-12-12T06:15:38Z,piccadilly,Piccadilly,10,Good Service,,
+2026-12-12T06:15:38Z,victoria,Victoria,10,Good Service,,
+2026-12-12T06:15:38Z,waterloo-city,Waterloo & City,4,Planned Closure,"Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day.",Information
