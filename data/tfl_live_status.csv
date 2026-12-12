@@ -61923,3 +61923,14 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-12T08:15:44Z,piccadilly,Piccadilly,10,Good Service,,
 2026-12-12T08:15:44Z,victoria,Victoria,10,Good Service,,
 2026-12-12T08:15:44Z,waterloo-city,Waterloo & City,4,Planned Closure,"Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day.",Information
+2026-12-12T08:30:47Z,bakerloo,Bakerloo,10,Good Service,,
+2026-12-12T08:30:47Z,central,Central,9,Minor Delays,Central Line: Minor delays between North Acton and Ealing Broadway/West Ruislip and between Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-12T08:30:47Z,circle,Circle,9,Minor Delays,Circle Line: Minor delays clockwise only while we deal with a customer incident at Hammersmith. GOOD SERVICE anticlockwise.,RealTime
+2026-12-12T08:30:47Z,district,District,10,Good Service,,
+2026-12-12T08:30:47Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-12T08:30:47Z,jubilee,Jubilee,10,Good Service,,
+2026-12-12T08:30:47Z,metropolitan,Metropolitan,6,Severe Delays,Metropolitan Line: Severe delays between Harrow-on-the-Hill and Uxbridge and SEVERE DELAYS between Watford and Moor Park due to train cancellations. GOOD SERVICE on the rest of line.,RealTime
+2026-12-12T08:30:47Z,northern,Northern,10,Good Service,,
+2026-12-12T08:30:47Z,piccadilly,Piccadilly,10,Good Service,,
+2026-12-12T08:30:47Z,victoria,Victoria,10,Good Service,,
+2026-12-12T08:30:47Z,waterloo-city,Waterloo & City,4,Planned Closure,"Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day.",Information
