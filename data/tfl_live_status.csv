@@ -62796,3 +62796,14 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-13T01:29:47Z,piccadilly,Piccadilly,10,Good Service,,
 2026-12-13T01:29:47Z,victoria,Victoria,10,Good Service,,
 2026-12-13T01:29:47Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-12-13T01:30:50Z,bakerloo,Bakerloo,20,Service Closed,Bakerloo Line: Service will resume later this morning.,RealTime
+2026-12-13T01:30:50Z,central,Central,5,Part Closure,"CENTRAL LINE: Sunday 13 December, between 0130 and 0530, no Saturday Night Tube service between Marble Arch and Ealing Broadway. Replacement bus service CL1 operates between Marble Arch and Ealing Broadway via Lancaster Gate, Queensway, Notting Hill Gate, Holland Park, Shepherds Bush, White City, East Acton, North Acton and West Acton.",PlannedWork
+2026-12-13T01:30:50Z,circle,Circle,20,Service Closed,Circle Line: Service will resume later this morning.,RealTime
+2026-12-13T01:30:50Z,district,District,20,Service Closed,District Line: Service will resume later this morning.,RealTime
+2026-12-13T01:30:50Z,hammersmith-city,Hammersmith & City,20,Service Closed,Hammersmith and City Line: Service will resume later this morning.,RealTime
+2026-12-13T01:30:50Z,jubilee,Jubilee,9,Minor Delays,Jubilee Line: Minor delays due to train cancellations.,RealTime
+2026-12-13T01:30:50Z,metropolitan,Metropolitan,20,Service Closed,Metropolitan Line: Service will resume later this morning.,RealTime
+2026-12-13T01:30:50Z,northern,Northern,10,Good Service,,
+2026-12-13T01:30:50Z,piccadilly,Piccadilly,10,Good Service,,
+2026-12-13T01:30:50Z,victoria,Victoria,10,Good Service,,
+2026-12-13T01:30:50Z,waterloo-city,Waterloo & City,10,Good Service,,
