@@ -63093,3 +63093,14 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-13T08:01:03Z,piccadilly,Piccadilly,3,Part Suspended,Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.,RealTime
 2026-12-13T08:01:03Z,victoria,Victoria,10,Good Service,,
 2026-12-13T08:01:03Z,waterloo-city,Waterloo & City,4,Planned Closure,"Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day.",Information
+2026-12-13T08:15:39Z,bakerloo,Bakerloo,10,Good Service,,
+2026-12-13T08:15:39Z,central,Central,5,Part Closure,"CENTRAL LINE: Sunday 13 December, from 0530, no service between White City and Ealing Broadway / Northolt. Replacement buses operate.",PlannedWork
+2026-12-13T08:15:39Z,circle,Circle,10,Good Service,,
+2026-12-13T08:15:39Z,district,District,10,Good Service,,
+2026-12-13T08:15:39Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-13T08:15:39Z,jubilee,Jubilee,3,Part Suspended,Jubilee Line: No service between Wembley Park and Willesden Green while we fix a points failure at Neasden. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-13T08:15:39Z,metropolitan,Metropolitan,3,Part Suspended,Metropolitan Line: No service between Wembley park and Aldgate Southbound while we fix a points failure at Neasden. SEVERE DELAYS on the rest of the line.,RealTime
+2026-12-13T08:15:39Z,northern,Northern,10,Good Service,,
+2026-12-13T08:15:39Z,piccadilly,Piccadilly,3,Part Suspended,Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-13T08:15:39Z,victoria,Victoria,10,Good Service,,
+2026-12-13T08:15:39Z,waterloo-city,Waterloo & City,4,Planned Closure,"Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day.",Information
