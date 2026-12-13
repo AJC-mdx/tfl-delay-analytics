@@ -63509,3 +63509,15 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-13T17:00:58Z,piccadilly,Piccadilly,3,Part Suspended,Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.,RealTime
 2026-12-13T17:00:58Z,victoria,Victoria,10,Good Service,,
 2026-12-13T17:00:58Z,waterloo-city,Waterloo & City,4,Planned Closure,"Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day.",Information
+2026-12-13T17:15:34Z,bakerloo,Bakerloo,6,Severe Delays,"Bakerloo Line: Severe delays due to train cancellations. Tickets are being accepted on London Buses, Lioness Line, London Northwestern Railway and Thameslink via any reasonable route.",RealTime
+2026-12-13T17:15:34Z,central,Central,5,Part Closure,"CENTRAL LINE: Sunday 13 December, from 0530, no service between White City and Ealing Broadway / Northolt. Replacement buses operate.",PlannedWork
+2026-12-13T17:15:34Z,circle,Circle,10,Good Service,,
+2026-12-13T17:15:34Z,district,District,10,Good Service,,
+2026-12-13T17:15:34Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-13T17:15:34Z,jubilee,Jubilee,6,Severe Delays,"Jubilee Line: No service between Finchley Road and Waterloo while we fix a signal fault at Bond Street. SEVERE DELAYS rest of the line. London Buses, London Overground, DLR, Elizabeth Line, C2C, Southeastern and Thameslink accepting tickets via any reasonable route.",RealTime
+2026-12-13T17:15:34Z,jubilee,Jubilee,3,Part Suspended,"Jubilee Line: No service between Finchley Road and Waterloo while we fix a signal fault at Bond Street. SEVERE DELAYS rest of the line. London Buses, London Overground, DLR, Elizabeth Line, C2C, Southeastern and Thameslink accepting tickets via any reasonable route.",RealTime
+2026-12-13T17:15:34Z,metropolitan,Metropolitan,10,Good Service,,
+2026-12-13T17:15:34Z,northern,Northern,10,Good Service,,
+2026-12-13T17:15:34Z,piccadilly,Piccadilly,3,Part Suspended,Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-13T17:15:34Z,victoria,Victoria,10,Good Service,,
+2026-12-13T17:15:34Z,waterloo-city,Waterloo & City,4,Planned Closure,"Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day.",Information
