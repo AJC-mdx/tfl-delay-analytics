@@ -64417,3 +64417,16 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-14T12:30:48Z,piccadilly,Piccadilly,10,Good Service,,
 2026-12-14T12:30:48Z,victoria,Victoria,10,Good Service,,
 2026-12-14T12:30:48Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-12-14T12:45:45Z,bakerloo,Bakerloo,10,Good Service,,
+2026-12-14T12:45:45Z,central,Central,9,Minor Delays,Central Line: Minor delays due to train cancellations.,RealTime
+2026-12-14T12:45:45Z,circle,Circle,10,Good Service,,
+2026-12-14T12:45:45Z,district,District,10,Good Service,,
+2026-12-14T12:45:45Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-14T12:45:45Z,jubilee,Jubilee,6,Severe Delays,Jubilee Line: No service between Finchley Road and Canary Wharf eastbound only and Severe delays on the rest of the line while we fix faulty platform edge doors at Westminster and due to an earlier track fire at Canary Wharf.,RealTime
+2026-12-14T12:45:45Z,jubilee,Jubilee,3,Part Suspended,Jubilee Line: No service between Finchley Road and Canary Wharf eastbound only and Severe delays on the rest of the line while we fix faulty platform edge doors at Westminster and due to an earlier track fire at Canary Wharf.,RealTime
+2026-12-14T12:45:45Z,metropolitan,Metropolitan,9,Minor Delays,"Metropolitan Line: No service between Wembley Park and Aldgate while we fix a faulty train at Neasden. MINOR DELAYS on the rest of the line. Tickets are being accepted on London Buses, Lioness Line, London Northwestern Railway, Chiltern Railway and Thameslink services via any reasonable route.",RealTime
+2026-12-14T12:45:45Z,metropolitan,Metropolitan,3,Part Suspended,"Metropolitan Line: No service between Wembley Park and Aldgate while we fix a faulty train at Neasden. MINOR DELAYS on the rest of the line. Tickets are being accepted on London Buses, Lioness Line, London Northwestern Railway, Chiltern Railway and Thameslink services via any reasonable route.",RealTime
+2026-12-14T12:45:45Z,northern,Northern,10,Good Service,,
+2026-12-14T12:45:45Z,piccadilly,Piccadilly,10,Good Service,,
+2026-12-14T12:45:45Z,victoria,Victoria,10,Good Service,,
+2026-12-14T12:45:45Z,waterloo-city,Waterloo & City,10,Good Service,,
