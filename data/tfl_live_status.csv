@@ -64406,3 +64406,14 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-14T12:15:36Z,piccadilly,Piccadilly,10,Good Service,,
 2026-12-14T12:15:36Z,victoria,Victoria,10,Good Service,,
 2026-12-14T12:15:36Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-12-14T12:30:48Z,bakerloo,Bakerloo,10,Good Service,,
+2026-12-14T12:30:48Z,central,Central,9,Minor Delays,Central Line: Minor delays due to train cancellations.,RealTime
+2026-12-14T12:30:48Z,circle,Circle,10,Good Service,,
+2026-12-14T12:30:48Z,district,District,10,Good Service,,
+2026-12-14T12:30:48Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-14T12:30:48Z,jubilee,Jubilee,9,Minor Delays,Jubilee Line: Minor delays due to an earlier track fire at Canary Wharf.,RealTime
+2026-12-14T12:30:48Z,metropolitan,Metropolitan,3,Part Suspended,"Metropolitan Line: No service between Wembley Park and Aldgate while we fix a faulty train at Neasden. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Buses, Lioness Line, London Northwestern Railway, Chiltern Railway and Thameslink services via any reasonable route.",RealTime
+2026-12-14T12:30:48Z,northern,Northern,10,Good Service,,
+2026-12-14T12:30:48Z,piccadilly,Piccadilly,10,Good Service,,
+2026-12-14T12:30:48Z,victoria,Victoria,10,Good Service,,
+2026-12-14T12:30:48Z,waterloo-city,Waterloo & City,10,Good Service,,
