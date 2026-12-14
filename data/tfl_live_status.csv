@@ -64373,3 +64373,14 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-14T11:30:49Z,piccadilly,Piccadilly,10,Good Service,,
 2026-12-14T11:30:49Z,victoria,Victoria,10,Good Service,,
 2026-12-14T11:30:49Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-12-14T11:45:33Z,bakerloo,Bakerloo,10,Good Service,,
+2026-12-14T11:45:33Z,central,Central,9,Minor Delays,Central Line: Minor delays due to train cancellations.,RealTime
+2026-12-14T11:45:33Z,circle,Circle,10,Good Service,,
+2026-12-14T11:45:33Z,district,District,10,Good Service,,
+2026-12-14T11:45:33Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-14T11:45:33Z,jubilee,Jubilee,9,Minor Delays,Jubilee Line: Minor delays due to an earlier track fire at Canary Wharf.,RealTime
+2026-12-14T11:45:33Z,metropolitan,Metropolitan,10,Good Service,,
+2026-12-14T11:45:33Z,northern,Northern,10,Good Service,,
+2026-12-14T11:45:33Z,piccadilly,Piccadilly,10,Good Service,,
+2026-12-14T11:45:33Z,victoria,Victoria,10,Good Service,,
+2026-12-14T11:45:33Z,waterloo-city,Waterloo & City,10,Good Service,,
