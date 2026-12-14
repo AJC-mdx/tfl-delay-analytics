@@ -64736,3 +64736,14 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-14T19:30:49Z,piccadilly,Piccadilly,10,Good Service,,
 2026-12-14T19:30:49Z,victoria,Victoria,10,Good Service,,
 2026-12-14T19:30:49Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-12-14T19:45:38Z,bakerloo,Bakerloo,6,Severe Delays,"Bakerloo Line: Severe delays due to train cancellations. Tickets are being accepted on London buses, Lioness line, London Northwestern and Thameslink service via any reasonable route.",RealTime
+2026-12-14T19:45:38Z,central,Central,9,Minor Delays,Central Line: Minor delays due to train cancellations.,RealTime
+2026-12-14T19:45:38Z,circle,Circle,10,Good Service,,
+2026-12-14T19:45:38Z,district,District,10,Good Service,,
+2026-12-14T19:45:38Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-14T19:45:38Z,jubilee,Jubilee,9,Minor Delays,Jubilee Line: Minor delays due to earlier faulty platform edge doors at Westminster .,RealTime
+2026-12-14T19:45:38Z,metropolitan,Metropolitan,10,Good Service,,
+2026-12-14T19:45:38Z,northern,Northern,10,Good Service,,
+2026-12-14T19:45:38Z,piccadilly,Piccadilly,10,Good Service,,
+2026-12-14T19:45:38Z,victoria,Victoria,10,Good Service,,
+2026-12-14T19:45:38Z,waterloo-city,Waterloo & City,10,Good Service,,
