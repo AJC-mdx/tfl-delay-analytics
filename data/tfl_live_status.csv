@@ -65587,3 +65587,14 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-15T14:30:50Z,piccadilly,Piccadilly,10,Good Service,,
 2026-12-15T14:30:50Z,victoria,Victoria,10,Good Service,,
 2026-12-15T14:30:50Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-12-15T14:45:37Z,bakerloo,Bakerloo,9,Minor Delays,Bakerloo Line: Minor delays due to train cancellations.,RealTime
+2026-12-15T14:45:37Z,central,Central,10,Good Service,,
+2026-12-15T14:45:37Z,circle,Circle,10,Good Service,,
+2026-12-15T14:45:37Z,district,District,6,Severe Delays,District Line: Severe delays between Turnham Green and Richmond while we fix a points failure at Turnham Green. GOOD SERVICE on the rest of the line. Tickets being accepted on London Buses and South Western Services.,RealTime
+2026-12-15T14:45:37Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-15T14:45:37Z,jubilee,Jubilee,10,Good Service,,
+2026-12-15T14:45:37Z,metropolitan,Metropolitan,10,Good Service,,
+2026-12-15T14:45:37Z,northern,Northern,10,Good Service,,
+2026-12-15T14:45:37Z,piccadilly,Piccadilly,10,Good Service,,
+2026-12-15T14:45:37Z,victoria,Victoria,10,Good Service,,
+2026-12-15T14:45:37Z,waterloo-city,Waterloo & City,10,Good Service,,
