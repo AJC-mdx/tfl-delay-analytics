@@ -66303,3 +66303,14 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-16T06:30:49Z,piccadilly,Piccadilly,10,Good Service,,
 2026-12-16T06:30:49Z,victoria,Victoria,6,Severe Delays,Victoria Line: Severe delays while we fix a points failure at Brixton.,RealTime
 2026-12-16T06:30:49Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-12-16T06:45:38Z,bakerloo,Bakerloo,10,Good Service,,
+2026-12-16T06:45:38Z,central,Central,10,Good Service,,
+2026-12-16T06:45:38Z,circle,Circle,10,Good Service,,
+2026-12-16T06:45:38Z,district,District,10,Good Service,,
+2026-12-16T06:45:38Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-16T06:45:38Z,jubilee,Jubilee,10,Good Service,,
+2026-12-16T06:45:38Z,metropolitan,Metropolitan,10,Good Service,,
+2026-12-16T06:45:38Z,northern,Northern,10,Good Service,,
+2026-12-16T06:45:38Z,piccadilly,Piccadilly,10,Good Service,,
+2026-12-16T06:45:38Z,victoria,Victoria,9,Minor Delays,Victoria Line: Minor delays due to an earlier points failure at Brixton.,RealTime
+2026-12-16T06:45:38Z,waterloo-city,Waterloo & City,10,Good Service,,
