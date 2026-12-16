@@ -66780,3 +66780,14 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-16T17:00:59Z,piccadilly,Piccadilly,10,Good Service,,
 2026-12-16T17:00:59Z,victoria,Victoria,9,Minor Delays,Victoria Line: Minor delays due to an earlier points failure at Brixton.,RealTime
 2026-12-16T17:00:59Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-12-16T17:15:47Z,bakerloo,Bakerloo,9,Minor Delays,Bakerloo Line: Minor delays due to train cancellations.,RealTime
+2026-12-16T17:15:47Z,central,Central,9,Minor Delays,Central Line: Minor delays due to train cancellations.,RealTime
+2026-12-16T17:15:47Z,circle,Circle,10,Good Service,,
+2026-12-16T17:15:47Z,district,District,10,Good Service,,
+2026-12-16T17:15:47Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-16T17:15:47Z,jubilee,Jubilee,10,Good Service,,
+2026-12-16T17:15:47Z,metropolitan,Metropolitan,10,Good Service,,
+2026-12-16T17:15:47Z,northern,Northern,10,Good Service,,
+2026-12-16T17:15:47Z,piccadilly,Piccadilly,10,Good Service,,
+2026-12-16T17:15:47Z,victoria,Victoria,9,Minor Delays,Victoria Line: Minor delays due to an earlier points failure at Brixton.,RealTime
+2026-12-16T17:15:47Z,waterloo-city,Waterloo & City,10,Good Service,,
