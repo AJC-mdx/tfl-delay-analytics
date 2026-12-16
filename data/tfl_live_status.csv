@@ -66768,3 +66768,15 @@ MINOR DELAYS on the rest of the line due to an earlier faulty train at Baker Str
 2026-12-16T16:45:37Z,piccadilly,Piccadilly,10,Good Service,,
 2026-12-16T16:45:37Z,victoria,Victoria,9,Minor Delays,Victoria Line: Minor delays due to an earlier points failure at Brixton.,RealTime
 2026-12-16T16:45:37Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-12-16T17:00:59Z,bakerloo,Bakerloo,9,Minor Delays,Bakerloo Line: Minor delays due to train cancellations.,RealTime
+2026-12-16T17:00:59Z,central,Central,6,Severe Delays,Central Line: Severe delays between Leytonstone and Epping/Hainault via Newbury Park due to a customer incident at Stratford. Tickets being accepted on London Buses. MINOR DELAYS on the rest of the line.,RealTime
+2026-12-16T17:00:59Z,central,Central,9,Minor Delays,Central Line: Severe delays between Leytonstone and Epping/Hainault via Newbury Park due to a customer incident at Stratford. Tickets being accepted on London Buses. MINOR DELAYS on the rest of the line.,RealTime
+2026-12-16T17:00:59Z,circle,Circle,10,Good Service,,
+2026-12-16T17:00:59Z,district,District,10,Good Service,,
+2026-12-16T17:00:59Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-16T17:00:59Z,jubilee,Jubilee,10,Good Service,,
+2026-12-16T17:00:59Z,metropolitan,Metropolitan,10,Good Service,,
+2026-12-16T17:00:59Z,northern,Northern,10,Good Service,,
+2026-12-16T17:00:59Z,piccadilly,Piccadilly,10,Good Service,,
+2026-12-16T17:00:59Z,victoria,Victoria,9,Minor Delays,Victoria Line: Minor delays due to an earlier points failure at Brixton.,RealTime
+2026-12-16T17:00:59Z,waterloo-city,Waterloo & City,10,Good Service,,
