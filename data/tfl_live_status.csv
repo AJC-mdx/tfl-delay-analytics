@@ -70042,3 +70042,15 @@ SEVERE DELAYS on the rest of the line. Tickets are being accepted on London Buse
 2026-12-19T15:01:04Z,piccadilly,Piccadilly,10,Good Service,,
 2026-12-19T15:01:04Z,victoria,Victoria,10,Good Service,,
 2026-12-19T15:01:04Z,waterloo-city,Waterloo & City,4,Planned Closure,"Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day.",Information
+2026-12-19T15:16:01Z,bakerloo,Bakerloo,6,Severe Delays,"Bakerloo Line: Severe delays between Queen's Park and Harrow & Wealdstone and MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses, Lioness line and London Northwestern services via reasonable route.",RealTime
+2026-12-19T15:16:01Z,bakerloo,Bakerloo,9,Minor Delays,"Bakerloo Line: Severe delays between Queen's Park and Harrow & Wealdstone and MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses, Lioness line and London Northwestern services via reasonable route.",RealTime
+2026-12-19T15:16:01Z,central,Central,9,Minor Delays,"Central Line: Minor delays between North Acton and Ealing Broadway / West Ruislip and between, Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line.",RealTime
+2026-12-19T15:16:01Z,circle,Circle,9,Minor Delays,Circle Line: Minor delays due to train cancellations.,RealTime
+2026-12-19T15:16:01Z,district,District,6,Severe Delays,District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  GOOD SERVICE on the rest of the line.,RealTime
+2026-12-19T15:16:01Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-19T15:16:01Z,jubilee,Jubilee,10,Good Service,,
+2026-12-19T15:16:01Z,metropolitan,Metropolitan,10,Good Service,,
+2026-12-19T15:16:01Z,northern,Northern,10,Good Service,,
+2026-12-19T15:16:01Z,piccadilly,Piccadilly,10,Good Service,,
+2026-12-19T15:16:01Z,victoria,Victoria,10,Good Service,,
+2026-12-19T15:16:01Z,waterloo-city,Waterloo & City,4,Planned Closure,"Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day.",Information
