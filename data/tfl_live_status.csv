@@ -73438,3 +73438,14 @@ SEVERE DELAYS on the rest of the line. Tickets are being accepted on London Buse
 2026-12-22T15:30:59Z,piccadilly,Piccadilly,10,Good Service,,
 2026-12-22T15:30:59Z,victoria,Victoria,10,Good Service,,
 2026-12-22T15:30:59Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-12-22T15:45:47Z,bakerloo,Bakerloo,10,Good Service,,
+2026-12-22T15:45:47Z,central,Central,9,Minor Delays,Central Line: Minor delays due to train cancellations.,RealTime
+2026-12-22T15:45:47Z,circle,Circle,9,Minor Delays,Circle Line: Minor delays due to an earlier faulty train at Edgware Road.,RealTime
+2026-12-22T15:45:47Z,district,District,6,Severe Delays,District Line: Severe delays between Earl's Court to Edgware Road due to an earlier faulty train at Edgware Road. GOOD SERVICE on the rest of the lien. Tickets are being accepted on London Buses.,RealTime
+2026-12-22T15:45:47Z,hammersmith-city,Hammersmith & City,9,Minor Delays,Hammersmith and City Line: Minor delays due to an earlier faulty train at Edgware Road.,RealTime
+2026-12-22T15:45:47Z,jubilee,Jubilee,10,Good Service,,
+2026-12-22T15:45:47Z,metropolitan,Metropolitan,10,Good Service,,
+2026-12-22T15:45:47Z,northern,Northern,10,Good Service,,
+2026-12-22T15:45:47Z,piccadilly,Piccadilly,10,Good Service,,
+2026-12-22T15:45:47Z,victoria,Victoria,10,Good Service,,
+2026-12-22T15:45:47Z,waterloo-city,Waterloo & City,10,Good Service,,
