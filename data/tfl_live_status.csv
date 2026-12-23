@@ -73891,3 +73891,15 @@ SEVERE DELAYS on the rest of the line. Tickets are being accepted on London Buse
 2026-12-23T01:01:09Z,piccadilly,Piccadilly,6,Severe Delays,Piccadilly Line: Severe delays between Rayners Lane and Acton Town eastbound only due to an earlier trespasser on the track at Rayners Lane. Tickets will be accepted on London Buses. GOOD SERVICE on the rest of the line.,RealTime
 2026-12-23T01:01:09Z,victoria,Victoria,10,Good Service,,
 2026-12-23T01:01:09Z,waterloo-city,Waterloo & City,20,Service Closed,Waterloo and City Line: Service will resume at 06:00.,RealTime
+2026-12-23T01:16:00Z,bakerloo,Bakerloo,10,Good Service,,
+2026-12-23T01:16:00Z,central,Central,6,Severe Delays,"Central Line: Severe delays due to an earlier trespasser on the track at Leytonstone. Tickets are being accepted on London Buses, Elizabeth line, Great Western Railway, Chiltern Railway's and Greater Anglia.",RealTime
+2026-12-23T01:16:00Z,circle,Circle,10,Good Service,,
+2026-12-23T01:16:00Z,district,District,10,Good Service,,
+2026-12-23T01:16:00Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-23T01:16:00Z,jubilee,Jubilee,10,Good Service,,
+2026-12-23T01:16:00Z,metropolitan,Metropolitan,9,Minor Delays,Metropolitan Line: Severe delays between Harrow-on-the-Hill and Uxbridge due to an earlier trespasser on the track at Rayners Lane. MINOR DELAYS on the rest of the line. Tickets are being accepted on London Buses.,RealTime
+2026-12-23T01:16:00Z,metropolitan,Metropolitan,6,Severe Delays,Metropolitan Line: Severe delays between Harrow-on-the-Hill and Uxbridge due to an earlier trespasser on the track at Rayners Lane. MINOR DELAYS on the rest of the line. Tickets are being accepted on London Buses.,RealTime
+2026-12-23T01:16:00Z,northern,Northern,10,Good Service,,
+2026-12-23T01:16:00Z,piccadilly,Piccadilly,6,Severe Delays,Piccadilly Line: Severe delays between Rayners Lane and Acton Town eastbound only due to an earlier trespasser on the track at Rayners Lane. Tickets will be accepted on London Buses. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-23T01:16:00Z,victoria,Victoria,10,Good Service,,
+2026-12-23T01:16:00Z,waterloo-city,Waterloo & City,20,Service Closed,Waterloo and City Line: Service will resume at 06:00.,RealTime
