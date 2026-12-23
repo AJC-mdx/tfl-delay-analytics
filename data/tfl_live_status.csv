@@ -74664,3 +74664,15 @@ SEVERE DELAYS on the rest of the line. Tickets are being accepted on London Buse
 2026-12-23T17:45:47Z,piccadilly,Piccadilly,10,Good Service,,
 2026-12-23T17:45:47Z,victoria,Victoria,10,Good Service,,
 2026-12-23T17:45:47Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-12-23T18:01:09Z,bakerloo,Bakerloo,9,Minor Delays,Bakerloo Line: Minor delays between Stonebridge Park and Harrow & Wealdstone due to an earlier customer incident at Willesden Junction. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-23T18:01:09Z,central,Central,9,Minor Delays,Central Line: Minor delays due to train cancellations.,RealTime
+2026-12-23T18:01:09Z,circle,Circle,10,Good Service,,
+2026-12-23T18:01:09Z,district,District,10,Good Service,,
+2026-12-23T18:01:09Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-23T18:01:09Z,jubilee,Jubilee,10,Good Service,,
+2026-12-23T18:01:09Z,metropolitan,Metropolitan,6,Severe Delays,"Metropolitan Line: No service between Baker Street and Aldgate and SEVERE DELAYS on the rest of the line due to an earlier signal systems failure at Neasden. Tickets are being accepted on London Buses, Thameslink, Lioness line, Chiltern Railway's, and London Northwestern Railway services.",RealTime
+2026-12-23T18:01:09Z,metropolitan,Metropolitan,3,Part Suspended,"Metropolitan Line: No service between Baker Street and Aldgate and SEVERE DELAYS on the rest of the line due to an earlier signal systems failure at Neasden. Tickets are being accepted on London Buses, Thameslink, Lioness line, Chiltern Railway's, and London Northwestern Railway services.",RealTime
+2026-12-23T18:01:09Z,northern,Northern,10,Good Service,,
+2026-12-23T18:01:09Z,piccadilly,Piccadilly,10,Good Service,,
+2026-12-23T18:01:09Z,victoria,Victoria,10,Good Service,,
+2026-12-23T18:01:09Z,waterloo-city,Waterloo & City,10,Good Service,,
