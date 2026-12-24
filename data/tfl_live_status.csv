@@ -75282,3 +75282,14 @@ SEVERE DELAYS on the rest of the line. Tickets are being accepted on London Buse
 2026-12-24T06:45:44Z,piccadilly,Piccadilly,5,Part Closure,"PICCADILLY LINE: Christmas Eve, 24 December, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead.",PlannedWork
 2026-12-24T06:45:44Z,victoria,Victoria,10,Good Service,,
 2026-12-24T06:45:44Z,waterloo-city,Waterloo & City,2,Suspended,Waterloo and City Line: No service while we fix a signal system failure. Tickets are being accepted on London Buses.,RealTime
+2026-12-24T07:01:10Z,bakerloo,Bakerloo,10,Good Service,,
+2026-12-24T07:01:10Z,central,Central,10,Good Service,,
+2026-12-24T07:01:10Z,circle,Circle,10,Good Service,,
+2026-12-24T07:01:10Z,district,District,5,Part Closure,"DISTRICT LINE: Christmas Eve, 24 December, no service between Earls Court and Kensington (Olympia) due to our amended Christmas timetable.",PlannedWork
+2026-12-24T07:01:10Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-24T07:01:10Z,jubilee,Jubilee,10,Good Service,,
+2026-12-24T07:01:10Z,metropolitan,Metropolitan,10,Good Service,,
+2026-12-24T07:01:10Z,northern,Northern,10,Good Service,,
+2026-12-24T07:01:10Z,piccadilly,Piccadilly,5,Part Closure,"PICCADILLY LINE: Christmas Eve, 24 December, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead.",PlannedWork
+2026-12-24T07:01:10Z,victoria,Victoria,10,Good Service,,
+2026-12-24T07:01:10Z,waterloo-city,Waterloo & City,6,Severe Delays,Waterloo and City Line: Severe delays while we fix a signal system failure. Tickets are being accepted on London Buses.,RealTime
