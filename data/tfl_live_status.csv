@@ -75645,3 +75645,15 @@ SEVERE DELAYS on the rest of the line. Tickets are being accepted on London Buse
 2026-12-24T14:45:43Z,piccadilly,Piccadilly,5,Part Closure,"PICCADILLY LINE: Christmas Eve, 24 December, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead.",PlannedWork
 2026-12-24T14:45:43Z,victoria,Victoria,10,Good Service,,
 2026-12-24T14:45:43Z,waterloo-city,Waterloo & City,6,Severe Delays,Waterloo and City Line: Severe delays due to a signal system failure. Tickets are being accepted on London Buses.,RealTime
+2026-12-24T15:01:11Z,bakerloo,Bakerloo,10,Good Service,,
+2026-12-24T15:01:11Z,central,Central,9,Minor Delays,"Central Line: Minor delays between North Acton and Ealing Broadway/West Ruislip, and between Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line.",RealTime
+2026-12-24T15:01:11Z,circle,Circle,10,Good Service,,
+2026-12-24T15:01:11Z,district,District,5,Part Closure,"DISTRICT LINE: Christmas Eve, 24 December, no service between Earls Court and Kensington (Olympia) due to our amended Christmas timetable.",PlannedWork
+2026-12-24T15:01:11Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-24T15:01:11Z,jubilee,Jubilee,10,Good Service,,
+2026-12-24T15:01:11Z,metropolitan,Metropolitan,10,Good Service,,
+2026-12-24T15:01:11Z,northern,Northern,9,Minor Delays,Northern Line: No service between Tooting Broadway and Morden while we deal with a track fire at Morden. Tickets are being accepted by London Buses and London Trams. MINOR DELAYS on the rest of the line.,RealTime
+2026-12-24T15:01:11Z,northern,Northern,3,Part Suspended,Northern Line: No service between Tooting Broadway and Morden while we deal with a track fire at Morden. Tickets are being accepted by London Buses and London Trams. MINOR DELAYS on the rest of the line.,RealTime
+2026-12-24T15:01:11Z,piccadilly,Piccadilly,5,Part Closure,"PICCADILLY LINE: Christmas Eve, 24 December, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead.",PlannedWork
+2026-12-24T15:01:11Z,victoria,Victoria,10,Good Service,,
+2026-12-24T15:01:11Z,waterloo-city,Waterloo & City,6,Severe Delays,Waterloo and City Line: Severe delays due to a signal system failure. Tickets are being accepted on London Buses.,RealTime
