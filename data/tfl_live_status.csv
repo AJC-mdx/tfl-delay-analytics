@@ -76096,3 +76096,16 @@ SEVERE DELAYS on the rest of the line. Tickets are being accepted on London Buse
 2026-12-25T00:01:12Z,piccadilly,Piccadilly,5,Part Closure,"PICCADILLY LINE: Christmas Eve, 24 December, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead.",PlannedWork
 2026-12-25T00:01:12Z,victoria,Victoria,10,Good Service,,
 2026-12-25T00:01:12Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-12-25T00:15:43Z,bakerloo,Bakerloo,20,Service Closed,Bakerloo Line: Service closed. Service will resume after 07:00 on 26 December.,RealTime
+2026-12-25T00:15:43Z,central,Central,20,Service Closed,Central Line: Service closed. Service will resume after 07:00 on 26 December.,RealTime
+2026-12-25T00:15:43Z,circle,Circle,20,Service Closed,Circle Line: Service closed. Service will resume after 07:00 on 26 December.,RealTime
+2026-12-25T00:15:43Z,district,District,5,Part Closure,"DISTRICT LINE: Christmas Eve, 24 December, no service between Earls Court and Kensington (Olympia) due to our amended Christmas timetable.",PlannedWork
+2026-12-25T00:15:43Z,district,District,20,Service Closed,District Line: Service closed. Service will resume after 07:00 on 26 December.,RealTime
+2026-12-25T00:15:43Z,hammersmith-city,Hammersmith & City,20,Service Closed,Hammersmith and City Line: Service closed. Service will resume after 07:00 on 26 December.,RealTime
+2026-12-25T00:15:43Z,jubilee,Jubilee,20,Service Closed,Jubilee Line: Service closed. Service will resume after 07:00 on 26 December.,RealTime
+2026-12-25T00:15:43Z,metropolitan,Metropolitan,20,Service Closed,Metropolitan Line: Service closed. Service will resume after 07:00 on 26 December.,RealTime
+2026-12-25T00:15:43Z,northern,Northern,20,Service Closed,Northern Line: Service closed. Service will resume after 07:00 on 26 December.,RealTime
+2026-12-25T00:15:43Z,piccadilly,Piccadilly,5,Part Closure,"PICCADILLY LINE: Christmas Eve, 24 December, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead.",PlannedWork
+2026-12-25T00:15:43Z,piccadilly,Piccadilly,20,Service Closed,Piccadilly Line: Service closed. Service will resume after 07:00 on 26 December.,RealTime
+2026-12-25T00:15:43Z,victoria,Victoria,20,Service Closed,Victoria Line: Service closed. Service will resume after 07:00 on 26 December.,RealTime
+2026-12-25T00:15:43Z,waterloo-city,Waterloo & City,20,Service Closed,Waterloo and City Line: Service closed.,RealTime
