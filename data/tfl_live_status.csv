@@ -82841,3 +82841,14 @@ SEVERE DELAYS on the rest of the line. Tickets are being accepted on London Buse
 2026-12-30T04:15:45Z,piccadilly,Piccadilly,20,Service Closed,Piccadilly Line: Service will resume later this morning. There will be no service between Rayners Lane and Uxbridge due to planned engineering work.,RealTime
 2026-12-30T04:15:45Z,victoria,Victoria,20,Service Closed,Victoria Line: Service will resume later this morning.,RealTime
 2026-12-30T04:15:45Z,waterloo-city,Waterloo & City,20,Service Closed,Waterloo and City Line: Service will resume later this morning.,RealTime
+2026-12-30T04:31:00Z,bakerloo,Bakerloo,10,Good Service,,
+2026-12-30T04:31:00Z,central,Central,10,Good Service,,
+2026-12-30T04:31:00Z,circle,Circle,10,Good Service,,
+2026-12-30T04:31:00Z,district,District,5,Part Closure,"DISTRICT LINE: Boxing Day, 26 December to New Years Day, 1 January, no service between Earls Court and Kensington (Olympia) due to our amended Christmas timetable.",PlannedWork
+2026-12-30T04:31:00Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-30T04:31:00Z,jubilee,Jubilee,10,Good Service,,
+2026-12-30T04:31:00Z,metropolitan,Metropolitan,10,Good Service,,
+2026-12-30T04:31:00Z,northern,Northern,10,Good Service,,
+2026-12-30T04:31:00Z,piccadilly,Piccadilly,5,Part Closure,"PICCADILLY LINE: Boxing Day, 26 December to Sunday 3 January, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead.",PlannedWork
+2026-12-30T04:31:00Z,victoria,Victoria,10,Good Service,,
+2026-12-30T04:31:00Z,waterloo-city,Waterloo & City,20,Service Closed,Waterloo and City Line: Service will resume later this morning.,RealTime
