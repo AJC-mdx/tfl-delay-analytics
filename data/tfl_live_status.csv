@@ -83567,3 +83567,14 @@ SEVERE DELAYS on the rest of the line. Tickets are being accepted on London Buse
 2026-12-30T20:15:50Z,piccadilly,Piccadilly,5,Part Closure,"PICCADILLY LINE: Boxing Day, 26 December to Sunday 3 January, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead.",PlannedWork
 2026-12-30T20:15:50Z,victoria,Victoria,9,Minor Delays,Victoria Line: Minor delays due to an earlier signalling problem at Victoria.,RealTime
 2026-12-30T20:15:50Z,waterloo-city,Waterloo & City,10,Good Service,,
+2026-12-30T20:31:00Z,bakerloo,Bakerloo,3,Part Suspended,"Bakerloo Line: No service between Stonebridge Park and Harrow & Wealdstone while we fix a signal failure at Kenton. GOOD SERVICE on the rest of the line. Tickets are being accepted on London Buses, Lioness Line and London Northwestern Railway.",RealTime
+2026-12-30T20:31:00Z,central,Central,10,Good Service,,
+2026-12-30T20:31:00Z,circle,Circle,10,Good Service,,
+2026-12-30T20:31:00Z,district,District,9,Minor Delays,District Line: Minor delays between Barking and Upminster due to train cancellations. GOOD SERVICE on the rest of the line.,RealTime
+2026-12-30T20:31:00Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2026-12-30T20:31:00Z,jubilee,Jubilee,10,Good Service,,
+2026-12-30T20:31:00Z,metropolitan,Metropolitan,10,Good Service,,
+2026-12-30T20:31:00Z,northern,Northern,10,Good Service,,
+2026-12-30T20:31:00Z,piccadilly,Piccadilly,5,Part Closure,"PICCADILLY LINE: Boxing Day, 26 December to Sunday 3 January, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead.",PlannedWork
+2026-12-30T20:31:00Z,victoria,Victoria,10,Good Service,,
+2026-12-30T20:31:00Z,waterloo-city,Waterloo & City,10,Good Service,,
