@@ -85530,3 +85530,15 @@ SEVERE DELAYS on the rest of the line. Tickets are being accepted on London Buse
 2027-01-01T11:45:42Z,victoria,Victoria,10,Good Service,,
 2027-01-01T11:45:42Z,waterloo-city,Waterloo & City,4,Planned Closure,"WATERLOO & CITY LINE: Thursday 31 December to Sunday 3 January, no service on the line.",PlannedWork
 2027-01-01T11:45:42Z,waterloo-city,Waterloo & City,4,Planned Closure,"Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day.",Information
+2027-01-01T12:01:06Z,bakerloo,Bakerloo,6,Severe Delays,"Bakerloo Line: Severe delays due to an earlier faulty train at Baker Street. Tickets are being accepted on London Buses, Lioness Line, London Northwestern Railway and Thameslink services.",RealTime
+2027-01-01T12:01:06Z,central,Central,10,Good Service,,
+2027-01-01T12:01:06Z,circle,Circle,10,Good Service,,
+2027-01-01T12:01:06Z,district,District,10,Good Service,,
+2027-01-01T12:01:06Z,hammersmith-city,Hammersmith & City,10,Good Service,,
+2027-01-01T12:01:06Z,jubilee,Jubilee,10,Good Service,,
+2027-01-01T12:01:06Z,metropolitan,Metropolitan,10,Good Service,,
+2027-01-01T12:01:06Z,northern,Northern,10,Good Service,,
+2027-01-01T12:01:06Z,piccadilly,Piccadilly,5,Part Closure,"PICCADILLY LINE: Boxing Day, 26 December to Sunday 3 January, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead.",PlannedWork
+2027-01-01T12:01:06Z,victoria,Victoria,10,Good Service,,
+2027-01-01T12:01:06Z,waterloo-city,Waterloo & City,4,Planned Closure,"WATERLOO & CITY LINE: Thursday 31 December to Sunday 3 January, no service on the line.",PlannedWork
+2027-01-01T12:01:06Z,waterloo-city,Waterloo & City,4,Planned Closure,"Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day.",Information
